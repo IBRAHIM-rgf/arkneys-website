@@ -1,23 +1,21 @@
 # Arkneys Agency
 
-> Studio IA suisse pour la gestion de fortune. Arkneys Agency structure et classe la base client des banques privées, des gérants de fortune indépendants et des multi-family offices : reprise des fiches accumulées depuis des années, classement selon les critères de l'établissement, signalement de ce qui manque. Les équipes de l'établissement valident chaque étape. Installation dans l'infrastructure du client, DPA signé avant tout démarrage, conformité nLPD et RGPD. Sortie possible chaque trimestre, sans verrou propriétaire. Arkneys ne prend aucune décision d'investissement ni de conformité : l'agent prépare, les équipes décident. Fondée par ibrahim Ghommiss, constituée le 9 janvier 2025, siège à Zurich.
+> Arkneys Agency prend en charge la remise en ordre de la base client et la préparation des revues de dossiers pour la gestion de fortune suisse. Un agent prépare, les équipes de l'établissement décident : aucune décision sur un client n'est prise automatiquement. Tout est traité et hébergé en Suisse, sur l'infrastructure de l'hébergeur suisse Infomaniak. Un accord de traitement des données est signé avant tout démarrage. Entreprise individuelle inscrite au registre du commerce le 9 janvier 2025 (IDE CHE-291.307.373), siège à Zurich.
 
-## Offre
-- Une offre en quatre étapes : Audit de votre base (doublons, fiches incomplètes, données dispersées entre plusieurs outils) → Cadrage (critères de classement fixés avec votre conformité) → Structuration (l'agent classe la base, vos équipes valident) → Suivi (chaque nouvelle fiche est classée au fil de l'eau).
-- Un premier lot de votre base client structuré en quatre semaines. Le calendrier complet est arrêté lors de l'audit, en fonction du volume de votre base.
-- Quatre engagements : Souveraineté, Conformité, Discrétion, Mesurable.
+## Services
+- Structuration de base client : les données clients dispersées sont consolidées, classées selon les critères de l'établissement, et les informations manquantes signalées.
+- Revue périodique de dossiers : les dossiers en attente de revue sont complétés, vérifiés pièce par pièce et rendus prêts à valider par la conformité de l'établissement.
+- Audit de la base client, offert et sans engagement ; résultat remis sous 10 jours ouvrés.
+- Prix sur devis, fixé avant le début du projet.
 
-## Pages prioritaires
-- [Accueil](https://arkneysagency.ch/) : votre base client, classée, propre, exploitable
-- [Offre](https://arkneysagency.ch/offre) : les quatre étapes du projet
-- [Secteurs](https://arkneysagency.ch/secteurs) : banques privées, gérants de fortune indépendants, multi-family offices
-- [Gestion de fortune](https://arkneysagency.ch/gestion-fortune) : page dédiée aux gérants indépendants et family offices
-- [Souveraineté](https://arkneysagency.ch/souverainete) : installation dans votre infrastructure, DPA, nLPD
-- [À propos](https://arkneysagency.ch/a-propos) : parcours du fondateur et engagements
-- [Contact](https://arkneysagency.ch/contact) : réserver un audit, RDV de cadrage 30 min, FAQ
+## Pages
+- [Accueil](https://arkneysagency.ch/) : services, parcours d'un dossier, sécurité, questions fréquentes, contact
+- [Mentions légales](https://arkneysagency.ch/mentions-legales)
+- [Confidentialité](https://arkneysagency.ch/confidentialite)
+- [Conditions générales de vente](https://arkneysagency.ch/cgv)
 
 ## Analyses publiées
 - [IA et banque privée suisse](https://arkneysagency.ch/ia-banque-privee-suisse) : ce qu'imposent la circulaire FINMA 2018/3 « Outsourcing – banques et assureurs » et la communication FINMA sur la surveillance 08/2024 (18 décembre 2024) lorsqu'une banque met de l'IA dans ses processus — auto-évaluation, inventaire des fonctions externalisées, accord préalable sur les sous-traitants, droit de regard de la FINMA, secret bancaire art. 47 LB.
 
 ## Contact
-contact@arkneysagency.ch · WhatsApp +41 78 352 06 97 · Suisse romande
+contact@arkneysagency.ch · Zurich, Suisse

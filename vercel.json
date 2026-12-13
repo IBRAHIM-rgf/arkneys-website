@@ -6,62 +6,208 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "geolocation=(), microphone=(), camera=()" },
-        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(), microphone=(), camera=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        }
       ]
     },
     {
       "source": "/(.*).(png|jpg|jpeg|svg|webp|ico)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=604800, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, must-revalidate"
+        }
       ]
     }
   ],
   "redirects": [
-    { "source": "/home", "destination": "/", "permanent": true },
-    { "source": "/accueil", "destination": "/", "permanent": true },
-    { "source": "/hotellerie", "destination": "/", "permanent": true },
-    { "source": "/fiduciaire", "destination": "/", "permanent": true },
-    { "source": "/dentaire", "destination": "/", "permanent": true },
-    { "source": "/horlogerie", "destination": "/", "permanent": true },
-    { "source": "/ia-hotellerie-suisse-romande", "destination": "/", "permanent": true },
-    { "source": "/ia-suisse-vs-americaine-pme", "destination": "/", "permanent": true },
-    { "source": "/choisir-agence-ia-nlpd-suisse-romande", "destination": "/", "permanent": true },
-    { "source": "/agents", "destination": "/offre", "permanent": true },
-    { "source": "/agent-conversation", "destination": "/offre", "permanent": true },
-    { "source": "/agent-documents", "destination": "/offre", "permanent": true },
-    { "source": "/agent-veille", "destination": "/offre", "permanent": true },
-    { "source": "/agent-commerciaux", "destination": "/offre", "permanent": true },
-    { "source": "/agent-analytiques", "destination": "/offre", "permanent": true },
-    { "source": "/agent-traduction", "destination": "/offre", "permanent": true },
-    { "source": "/agent-sur-mesure", "destination": "/offre", "permanent": true },
-    { "source": "/en/hotellerie", "destination": "/en", "permanent": true },
-    { "source": "/en/fiduciaire", "destination": "/en", "permanent": true },
-    { "source": "/en/horlogerie", "destination": "/en", "permanent": true },
-    { "source": "/en/agents", "destination": "/en/offre", "permanent": true },
-    { "source": "/en/agent-conversation", "destination": "/en/offre", "permanent": true },
-    { "source": "/en/agent-documents", "destination": "/en/offre", "permanent": true },
-    { "source": "/en/agent-veille", "destination": "/en/offre", "permanent": true },
-    { "source": "/en/agent-commerciaux", "destination": "/en/offre", "permanent": true },
-    { "source": "/en/agent-analytiques", "destination": "/en/offre", "permanent": true },
-    { "source": "/en/agent-traduction", "destination": "/en/offre", "permanent": true },
-    { "source": "/en/agent-sur-mesure", "destination": "/en/offre", "permanent": true },
-    { "source": "/en/start", "destination": "/en/contact", "permanent": true },
-    { "source": "/de/hotellerie", "destination": "/de", "permanent": true },
-    { "source": "/de/fiduciaire", "destination": "/de", "permanent": true },
-    { "source": "/de/horlogerie", "destination": "/de", "permanent": true },
-    { "source": "/de/agents", "destination": "/de/offre", "permanent": true },
-    { "source": "/de/agent-conversation", "destination": "/de/offre", "permanent": true },
-    { "source": "/de/agent-documents", "destination": "/de/offre", "permanent": true },
-    { "source": "/de/agent-veille", "destination": "/de/offre", "permanent": true },
-    { "source": "/de/agent-commerciaux", "destination": "/de/offre", "permanent": true },
-    { "source": "/de/agent-analytiques", "destination": "/de/offre", "permanent": true },
-    { "source": "/de/agent-traduction", "destination": "/de/offre", "permanent": true },
-    { "source": "/de/agent-sur-mesure", "destination": "/de/offre", "permanent": true },
-    { "source": "/de/start", "destination": "/de/contact", "permanent": true },
-    { "source": "/start", "destination": "/contact", "permanent": true }
+    {
+      "source": "/en/mentions-legales",
+      "destination": "/mentions-legales",
+      "permanent": true
+    },
+    {
+      "source": "/de/mentions-legales",
+      "destination": "/mentions-legales",
+      "permanent": true
+    },
+    {
+      "source": "/en/confidentialite",
+      "destination": "/confidentialite",
+      "permanent": true
+    },
+    {
+      "source": "/de/confidentialite",
+      "destination": "/confidentialite",
+      "permanent": true
+    },
+    {
+      "source": "/en/cgv",
+      "destination": "/cgv",
+      "permanent": true
+    },
+    {
+      "source": "/de/cgv",
+      "destination": "/cgv",
+      "permanent": true
+    },
+    {
+      "source": "/en",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/de",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/de/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/accueil",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/hotellerie",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/fiduciaire",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/dentaire",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/horlogerie",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ia-hotellerie-suisse-romande",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ia-suisse-vs-americaine-pme",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/choisir-agence-ia-nlpd-suisse-romande",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/agents",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/agent-conversation",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/agent-documents",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/agent-veille",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/agent-commerciaux",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/agent-analytiques",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/agent-traduction",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/agent-sur-mesure",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/start",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/offre",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/secteurs",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/gestion-fortune",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/souverainete",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/a-propos",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/",
+      "permanent": true
+    }
   ]
 }
