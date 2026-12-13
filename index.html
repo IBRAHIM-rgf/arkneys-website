@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>IA pour la gestion de fortune en Suisse | Arkneys Agency</title>
-<meta name="description" content="Arkneys Agency structure et classe la base client des banques privées, gérants indépendants et family offices. Installation chez vous, DPA signé.">
-<meta property="og:title" content="IA pour la gestion de fortune en Suisse | Arkneys Agency">
-<meta property="og:description" content="Arkneys Agency structure et classe la base client des banques privées, gérants indépendants et family offices. Installation chez vous, DPA signé.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dossiers clients pour la gestion de fortune | Arkneys Agency</title>
+<meta name="description" content="Arkneys Agency remet en ordre votre base client et prépare vos revues de dossiers. Traitement et hébergement en Suisse, validation par vos équipes.">
+<meta property="og:title" content="Dossiers clients pour la gestion de fortune | Arkneys Agency">
+<meta property="og:description" content="Arkneys Agency remet en ordre votre base client et prépare vos revues de dossiers. Traitement et hébergement en Suisse, validation par vos équipes.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://arkneysagency.ch/">
 <meta property="og:site_name" content="Arkneys Agency">
@@ -14,716 +14,474 @@
 <link rel="canonical" href="https://arkneysagency.ch/">
 <link rel="alternate" hreflang="fr-CH" href="https://arkneysagency.ch/">
 <link rel="alternate" hreflang="x-default" href="https://arkneysagency.ch/">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://arkneysagency.ch/#organization",
-      "name": "Arkneys Agency",
-      "description": "Studio IA suisse pour la gestion de fortune : structuration et classement de la base client des banques privées, gérants indépendants et family offices. Installation dans l'infrastructure du client, DPA signé avant tout démarrage.",
-      "url": "https://arkneysagency.ch/",
-      "email": "contact@arkneysagency.ch",
-      "telephone": "+41783520697",
-      "founder": { "@type": "Person", "name": "ibrahim Ghommiss", "sameAs": ["https://www.linkedin.com/in/ibrahim-ghommiss-856b37213/"] },
-      "foundingDate": "2025-01-09",
-      "areaServed": { "@type": "AdministrativeArea", "name": "Suisse romande" },
-      "address": { "@type": "PostalAddress", "addressRegion": "Zurich", "addressCountry": "CH" },
-      "knowsAbout": ["Intelligence artificielle", "Agents IA", "Banque privée", "Gestion de fortune", "Family offices", "Conformité nLPD", "Souveraineté des données"],
-      "sameAs": ["https://www.linkedin.com/in/ibrahim-ghommiss-856b37213/"]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://arkneysagency.ch/#website",
-      "url": "https://arkneysagency.ch/",
-      "name": "Arkneys Agency",
-      "inLanguage": "fr-CH",
-      "publisher": { "@id": "https://arkneysagency.ch/#organization" }
-    }
-  ]
-}
-</script>
-
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-
-<script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
-
 <style>
-:root{
-  --ark-bg:#0b1018; --ark-bg-alt:#111824;
-  --ark-cyan:#b8925a; --ark-cyan-light:#c9a66e; --ark-cyan-bright:#dcc290;
-  --ark-text:#ece7dd; --ark-text-mid:rgba(236,231,221,0.72); --ark-text-dim:rgba(236,231,221,0.62);
-  --ark-border:rgba(236,231,221,0.18); --ark-border-strong:rgba(236,231,221,0.35);
-  --ark-surface:rgba(17,24,36,0.55);
-  --ark-emerald:#c9a66e;
-}
-*{box-sizing:border-box}
-html,body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,'Helvetica Now Var','Inter','Segoe UI',sans-serif;background:var(--ark-bg);color:var(--ark-text);min-height:100vh;line-height:1.5;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-
-/* === BACKGROUND VIDEO === */
-.ark-bg-video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:0.5}
-.ark-bg-overlay{position:fixed;inset:0;background:linear-gradient(180deg,rgba(11,16,24,0.45) 0%,rgba(11,16,24,0.75) 100%);z-index:1;pointer-events:none}
-
-/* === NAV === */
-.ark-nav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:20px 32px;background:rgba(11,16,24,0.4);backdrop-filter:blur(12px);border-bottom:1px solid var(--ark-border)}
-.ark-brand{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--ark-text);transition:opacity 0.2s}
-.ark-brand:hover{opacity:0.85}
-.ark-brand-symbol{width:28px;height:28px;color:var(--ark-text);flex-shrink:0}
-.ark-brand-text{display:inline-flex;align-items:baseline;line-height:1}
-.ark-nav-links{display:flex;gap:36px;align-items:center}
-.ark-nav-link{font-size:11px;letter-spacing:0.08em;color:var(--ark-text-mid);font-weight:500;text-transform:uppercase;transition:color 0.2s;cursor:pointer;display:inline-flex;align-items:center;gap:4px}
-.ark-nav-link:hover,.ark-nav-link.active{color:var(--ark-cyan-light)}
-.ark-nav-link[data-megamenu]:after{content:'';width:0;height:0;border-left:3px solid transparent;border-right:3px solid transparent;border-top:4px solid currentColor;margin-left:4px;opacity:0.5}
-
-/* === MEGA-MENU === */
-.ark-megamenu{position:fixed;top:68px;left:0;right:0;background:linear-gradient(180deg,rgba(11,16,24,0.96),rgba(17,24,36,0.96));backdrop-filter:blur(20px);border-bottom:1px solid var(--ark-border);padding:36px 32px 36px 32px;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity 0.18s,transform 0.18s,visibility 0.18s;z-index:55;box-shadow:0 16px 48px rgba(0,0,0,0.4)}
-.ark-megamenu.open{opacity:1;visibility:visible;transform:translateY(0)}
-.ark-megamenu-inner{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
-.ark-megamenu-section{display:flex;flex-direction:column;gap:4px}
-.ark-megamenu-title{font-size:9px;letter-spacing:0.14em;text-transform:uppercase;font-weight:700;color:var(--ark-cyan-light);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--ark-border)}
-.ark-megamenu-item{display:flex;align-items:flex-start;gap:12px;padding:10px 12px;margin:0 -12px;border-radius:10px;transition:background 0.15s;cursor:pointer}
-.ark-megamenu-item:hover{background:rgba(184,146,90,0.06)}
-.ark-megamenu-icon{width:32px;height:32px;border-radius:8px;background:rgba(184,146,90,0.1);border:1px solid var(--ark-border);display:flex;align-items:center;justify-content:center;color:var(--ark-cyan-light);flex-shrink:0}
-.ark-megamenu-content{display:flex;flex-direction:column;gap:2px;min-width:0}
-.ark-megamenu-label{font-size:13px;font-weight:600;color:var(--ark-text);letter-spacing:-0.005em}
-.ark-megamenu-desc{font-size:11px;color:var(--ark-text-dim);line-height:1.4}
-
-/* === LANG + CTA === */
-.ark-nav-right{display:flex;gap:16px;align-items:center}
-.ark-lang{display:flex;gap:4px;border:1px solid var(--ark-border);padding:3px;border-radius:999px;background:rgba(17,24,36,0.5)}
-.ark-lang button{font-size:10px;font-weight:600;letter-spacing:0.06em;padding:5px 12px;border-radius:999px;background:transparent;border:none;color:var(--ark-text-mid);cursor:pointer;font-family:inherit;transition:all 0.2s}
-.ark-lang button:hover{color:var(--ark-text)}
-.ark-lang button.active{color:#0b1018;background:var(--ark-cyan-light)}
-
-.ark-btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--ark-cyan-bright);color:#0b1018;padding:11px 22px;border-radius:999px;font-weight:700;font-size:11px;letter-spacing:0.06em;text-transform:uppercase;cursor:pointer;border:none;transition:all 0.2s;font-family:inherit}
-.ark-btn-primary:hover{background:var(--ark-cyan-light);transform:translateY(-1px);box-shadow:0 8px 24px rgba(184,146,90,0.25)}
-.ark-btn-secondary{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--ark-text);padding:11px 22px;border-radius:999px;font-weight:600;font-size:11px;letter-spacing:0.06em;text-transform:uppercase;cursor:pointer;border:1px solid var(--ark-border-strong);transition:all 0.2s;font-family:inherit}
-.ark-btn-secondary:hover{background:rgba(184,146,90,0.08);border-color:var(--ark-cyan);color:var(--ark-cyan-light)}
-
-/* === FADE-UP === */
-.fade-up{opacity:0;transform:translateY(20px);transition:opacity 0.7s cubic-bezier(0.16,1,0.3,1),transform 0.7s cubic-bezier(0.16,1,0.3,1)}
-.fade-up.visible{opacity:1;transform:translateY(0)}
-
-/* === SECTIONS WRAPPER === */
-.ark-page{position:relative;z-index:2;padding-top:88px}
-.ark-section-pad{padding:90px 32px}
-.ark-container{max-width:1400px;margin:0 auto}
-
-/* === TYPOGRAPHY === */
-.ark-h1{font-size:clamp(36px,5vw,64px);font-weight:700;line-height:1.05;letter-spacing:-0.025em;color:var(--ark-text);margin:0}
-.ark-h2{font-size:clamp(28px,4vw,48px);font-weight:700;line-height:1.08;letter-spacing:-0.02em;color:var(--ark-text);margin:0 0 24px}
-.ark-h3{font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-0.01em;color:var(--ark-text);margin:0 0 12px}
-.ark-tag{font-size:10px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--ark-cyan-light);display:inline-flex;align-items:center;gap:8px;padding:5px 14px;border:1px solid var(--ark-cyan);border-radius:999px;background:rgba(184,146,90,0.05)}
-.ark-lead{font-size:18px;line-height:1.6;color:var(--ark-text-mid);max-width:640px}
-.ark-counter{font-size:11px;font-weight:600;color:var(--ark-cyan-light);letter-spacing:0.15em;font-family:'SF Mono',Monaco,'Geist Mono',monospace}
-
-/* === CARDS === */
-.ark-card{background:linear-gradient(180deg,rgba(18,25,37,0.7) 0%,rgba(17,24,36,0.7) 100%);border:1px solid var(--ark-border);border-radius:16px;backdrop-filter:blur(8px);transition:all 0.25s;overflow:hidden}
-.ark-card:hover{border-color:var(--ark-border-strong);transform:translateY(-2px)}
-.ark-card-clickable{cursor:pointer}
-.ark-card-clickable:hover{border-color:var(--ark-cyan);box-shadow:0 12px 40px rgba(0,0,0,0.4),0 0 0 1px rgba(184,146,90,0.15)}
-
-/* === FOOTER === */
-.ark-footer{position:relative;z-index:3;background:rgba(11,16,24,0.85);backdrop-filter:blur(6px);padding:60px 32px 32px;border-top:1px solid var(--ark-border);margin-top:0}
-.ark-footer-grid{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:48px;margin-bottom:48px}
-.ark-footer-col-title{font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ark-cyan-light);font-weight:700;margin-bottom:16px}
-.ark-footer-link{display:block;font-size:13px;color:var(--ark-text-mid);padding:5px 0;transition:color 0.15s;cursor:pointer}
-.ark-footer-link:hover{color:var(--ark-cyan-light)}
-.ark-footer-bottom{max-width:1400px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding-top:24px;border-top:1px solid var(--ark-border);font-size:11px;color:var(--ark-text-dim);letter-spacing:0.05em}
-
-/* === COOKIES BANNER === */
-.ark-cookies{position:fixed;bottom:20px;left:20px;right:20px;background:rgba(11,16,24,0.95);backdrop-filter:blur(12px);border:1px solid var(--ark-border);border-radius:14px;padding:18px 22px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;z-index:80;max-width:920px;margin:0 auto;box-shadow:0 12px 40px rgba(0,0,0,0.4)}
-.ark-cookies.hidden{display:none}
-.ark-cookies-text{flex:1;font-size:12.5px;color:var(--ark-text-mid);line-height:1.5;min-width:240px}
-.ark-cookies-btn{background:var(--ark-cyan-bright);color:#0b1018;border:none;padding:9px 20px;border-radius:999px;font-weight:600;font-size:12px;letter-spacing:0.05em;cursor:pointer;text-transform:uppercase;font-family:inherit}
-
-/* === MODAL === */
-.ark-modal{position:fixed;inset:0;background:rgba(11,16,24,0.92);backdrop-filter:blur(8px);z-index:100;display:none;align-items:center;justify-content:center;padding:20px;animation:fadeIn 0.2s ease}
-.ark-modal.show{display:flex}
-.ark-modal-box{background:linear-gradient(180deg,#111824 0%,#0b1018 100%);border:1px solid var(--ark-border);border-radius:20px;max-width:620px;width:100%;max-height:85vh;overflow-y:auto;padding:32px 28px 24px;position:relative}
-.ark-modal-box h2{font-size:1.6rem;font-weight:700;margin:0 0 16px;color:var(--ark-text);letter-spacing:-0.01em}
-.ark-modal-box h3{font-size:11px;font-weight:600;color:var(--ark-cyan-light);margin:18px 0 6px;letter-spacing:0.1em;text-transform:uppercase}
-.ark-modal-box p{font-size:0.9rem;line-height:1.65;color:var(--ark-text-mid);margin:0 0 12px}
-.ark-modal-close{position:absolute;top:12px;right:12px;background:rgba(236,231,221,0.08);border:1px solid var(--ark-border);border-radius:50%;width:32px;height:32px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ark-text-mid);font-size:15px;font-family:inherit}
-.ark-modal-close:hover{background:rgba(184,146,90,0.15);color:var(--ark-cyan-light)}
-
-@keyframes fadeIn{from{opacity:0}to{opacity:1}}
-
-/* === RESPONSIVE === */
-@media (max-width:980px){
-  .ark-nav{padding:16px 18px}
-  .ark-nav-links{display:none}
-  .ark-megamenu-inner{grid-template-columns:1fr 1fr}
-  .ark-footer-grid{grid-template-columns:1fr 1fr;gap:32px}
-  .ark-section-pad{padding:60px 18px}
-  .ark-h1{font-size:clamp(28px,8vw,42px)}
-  .ark-h2{font-size:clamp(24px,6vw,36px)}
-  .ark-brand{font-size:12px;gap:8px}
-  .ark-brand-symbol{width:24px;height:24px}
-}
-
-
-/* === V2 — Spécifique 7 agents === */
-.ark-grid-7{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.ark-grid-7 > *:nth-child(5),
-.ark-grid-7 > *:nth-child(6),
-.ark-grid-7 > *:nth-child(7){grid-column:span 1}
-@media (max-width:1100px){.ark-grid-7{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:780px){.ark-grid-7{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:480px){.ark-grid-7{grid-template-columns:1fr}}
-
-.ark-agent-card{padding:24px 22px;display:flex;flex-direction:column;gap:12px;min-height:220px;text-decoration:none}
-.ark-agent-card-icon{width:44px;height:44px;border-radius:11px;background:rgba(184,146,90,0.1);border:1px solid var(--ark-border);display:flex;align-items:center;justify-content:center;color:var(--ark-cyan-light)}
-.ark-agent-card .ark-tag{font-size:9px;padding:3px 9px}
-.ark-agent-card h3{font-size:17px;font-weight:700;color:var(--ark-text);margin:0;letter-spacing:-0.01em}
-.ark-agent-card p{font-size:12.5px;color:var(--ark-text-mid);line-height:1.55;margin:0;flex:1}
-.ark-agent-card-link{font-size:11px;color:var(--ark-cyan-light);font-weight:700;letter-spacing:0.08em;text-transform:uppercase;margin-top:auto;display:inline-flex;align-items:center;gap:6px}
-
-/* Avant/Avec schéma */
-.ark-vs{display:grid;grid-template-columns:1fr auto 1fr;gap:24px;align-items:stretch}
-.ark-vs-box{background:linear-gradient(180deg,rgba(18,25,37,0.7),rgba(17,24,36,0.7));border:1px solid var(--ark-border);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:14px}
-.ark-vs-box.avant{border-left:3px solid #f87171}
-.ark-vs-box.avec{border-left:3px solid var(--ark-cyan)}
-.ark-vs-label{font-size:10px;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;color:var(--ark-text-dim)}
-.ark-vs-box.avant .ark-vs-label{color:#fca5a5}
-.ark-vs-box.avec .ark-vs-label{color:var(--ark-cyan-light)}
-.ark-vs-box p{margin:0;font-size:14px;color:var(--ark-text-mid);line-height:1.6}
-.ark-vs-arrow{display:flex;align-items:center;justify-content:center;color:var(--ark-cyan);font-size:24px}
-@media (max-width:760px){.ark-vs{grid-template-columns:1fr;gap:12px} .ark-vs-arrow{transform:rotate(90deg)}}
-
-/* Cas d'usage list */
-.ark-usecases{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:8px 24px}
-.ark-usecases li{padding:10px 0;font-size:14px;color:var(--ark-text-mid);line-height:1.55;display:flex;gap:12px;border-bottom:1px solid var(--ark-border)}
-.ark-usecases li:before{content:"→";color:var(--ark-cyan-light);font-weight:700;flex-shrink:0}
-@media (max-width:760px){.ark-usecases{grid-template-columns:1fr}}
-
-/* Quote/exemple highlight */
-.ark-exemple{padding:28px 32px;background:rgba(184,146,90,0.04);border-left:3px solid var(--ark-cyan);border-radius:0 14px 14px 0}
-.ark-exemple-label{font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ark-cyan-light);font-weight:700;margin-bottom:10px}
-.ark-exemple p{margin:0;font-size:15px;line-height:1.65;color:var(--ark-text)}
-
-/* === IDENTITÉ PISTE A (bronze, titres Cormorant Garamond auto-hébergés) === */
-@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/cormorant-garamond-latin-600-normal.woff2') format('woff2')}
-.ark-h1,.ark-h2,main h1,main h2{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-weight:600;letter-spacing:-0.005em}
-.ark-h1{font-size:clamp(42px,5.6vw,78px);line-height:1.04}
-.ark-h2{font-size:clamp(32px,4.4vw,56px);line-height:1.08}
-.ark-btn-primary,.ark-btn-secondary{border-radius:2px}
-@media (max-width:980px){.ark-h1{font-size:clamp(34px,9vw,48px)}.ark-h2{font-size:clamp(28px,7vw,40px)}}
-@media (max-width:600px){.ark-nav-right .ark-btn-primary{display:none}}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/space-grotesk-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/space-grotesk-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/inter-latin-600-normal.woff2') format('woff2')}
 </style>
-<script src="/mobile-nav.js" defer></script>
+<style>body{margin:0}a{color:#0F1B2D}a:hover{color:#7D5F33}html{scroll-behavior:smooth}</style>
+<style>
+@media (prefers-reduced-motion: no-preference){
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js ol>li{border-top-color:#E3E6EB !important;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),border-top-color .6s ease}
+.js ol>li.in{border-top-color:#0F1B2D !important}
+.js ol>li>span{transition:letter-spacing .6s ease}
+article{transition:transform .25s ease,box-shadow .25s ease}
+article:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(15,27,45,.12)}
+a[href]{transition:background-color .2s ease,color .2s ease,transform .2s ease}
+a[style*="border-radius: 8px"]:hover{transform:translateY(-2px)}
+.mq{display:flex;width:max-content;animation:mq 32s linear infinite}
+.mq:hover{animation-play-state:paused}
+.mq>div{display:flex;gap:64px;padding-right:64px;white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+.pulse{animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(15,27,45,.28)}50%{box-shadow:0 0 0 12px rgba(15,27,45,0)}}
+}
+</style>
+<style>
+.vl{display:flex;flex-wrap:wrap;gap:40px 56px;align-items:flex-start;justify-content:center}
+.vl-stage{position:relative;flex:1 1 320px;max-width:560px;height:470px;background:#F3ECDC;border-radius:18px;overflow:hidden}
+.vl-frame{position:absolute;inset:26px 12px 44px;border:1.5px dashed #0F1B2D;border-radius:16px}
+.vl-tag{position:absolute;top:14px;left:28px;background:#F3ECDC;padding:2px 10px;font-size:13px;font-weight:600;color:#0F1B2D;display:flex;gap:6px;align-items:center}
+.vl-safe{position:absolute;left:50%;top:176px;width:150px;height:120px;margin-left:-75px;background:#0F1B2D;border-radius:16px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(15,27,45,.22);z-index:2}
+.vl-safe:before{content:"";position:absolute;inset:8px;border:1.5px solid #3A4A63;border-radius:10px}
+.vl-safe:after{content:"";position:absolute;left:-5px;top:24px;width:6px;height:18px;background:#C9A66B;border-radius:2px;box-shadow:0 54px 0 #C9A66B}
+.vl-warn,.vl-ok{position:absolute;top:-10px;right:-10px}
+.vl-warn{width:26px;height:26px;border-radius:50%;background:#C9A66B;color:#0F1B2D;font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center}
+.vl-warn,.vl-ok{opacity:0;transform:scale(.4);transition:opacity .4s ease,transform .4s cubic-bezier(.3,1.6,.5,1)}
+.vl-doc{position:absolute;width:38px;height:48px;box-sizing:border-box;background:#FAF6EC;border:1.5px solid #0F1B2D;border-radius:5px;padding:9px 6px 0;display:flex;flex-direction:column;gap:5px;left:var(--tx);top:346px;box-shadow:0 2px 6px rgba(15,27,45,.08);z-index:1}
+.vl-doc i{display:block;height:2px;background:#AAB3C2;border-radius:2px}.vl-doc i:last-child{width:60%}
+.vl-miss{position:absolute;left:83.5%;top:346px;width:38px;height:48px;box-sizing:border-box;border:1.5px dashed #7D5F33;border-radius:5px;color:#7D5F33;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center;background:rgba(201,166,107,.14)}
+.vl-cap{position:absolute;left:0;right:0;bottom:13px;margin:0;text-align:center;font-size:13px;font-weight:500;color:#4A5568;height:20px}
+.vl-cap span{position:absolute;left:0;right:0;opacity:0;transition:opacity .5s ease}.vl-cap .c4{opacity:1}
+.vl-steps{list-style:none;margin:0;padding:0;flex:1 1 320px;max-width:520px;display:flex;flex-direction:column;gap:6px}
+.vl-step{display:flex;gap:16px;padding:14px;border-radius:12px;border-left:3px solid transparent;transition:opacity .5s ease,background-color .5s ease,border-color .5s ease}
+.vl-n{font-size:13px;font-weight:600;letter-spacing:.08em;color:#7D5F33;padding-top:4px}
+.vl-step h3{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px}
+.vl-step p{margin:4px 0 0;color:#4A5568;font-size:15px}
+.vl-live .vl-doc{transition-property:left,top,transform,opacity;transition-duration:1s;transition-timing-function:cubic-bezier(.5,0,.2,1)}
+.vl-live .vl-miss{opacity:0;transform:scale(.6);transition:opacity .4s ease .7s,transform .4s cubic-bezier(.3,1.6,.5,1) .7s}
+.vl-live .vl-cap .c4{opacity:0}
+.vl-live .vl-step{opacity:.6}
+.vl-live .vl-step.on{opacity:1;background:#F3ECDC;border-left-color:#7D5F33}
+.vl-live.p0 .vl-doc{left:var(--sx);top:var(--sy);transform:rotate(var(--sr))}
+.vl-live.p1 .vl-doc,.vl-live.p2 .vl-doc,.vl-live.p3 .vl-doc{left:calc(50% - 19px);top:212px;transform:scale(.25);opacity:0}
+.vl-live.p1 .vl-dial,.vl-live.p2 .vl-dial{animation:vlSpin 1.6s linear infinite}
+.vl-live.p2 .vl-safe{animation:vlGlow 1.1s ease-in-out infinite}
+.vl-live.p2 .vl-warn{opacity:1;transform:none}
+.vl-live.p3 .vl-ok,.vl-live.p4 .vl-ok{opacity:1;transform:none}
+.vl-live.p4 .vl-miss{opacity:1;transform:none}
+.vl-live.p0 .c0,.vl-live.p1 .c1,.vl-live.p2 .c2,.vl-live.p3 .c3,.vl-live.p4 .c4{opacity:1}
+@keyframes vlSpin{to{transform:rotate(360deg)}}
+@keyframes vlGlow{0%,100%{box-shadow:0 10px 24px rgba(15,27,45,.22),0 0 0 0 rgba(201,166,107,.55)}50%{box-shadow:0 10px 24px rgba(15,27,45,.22),0 0 0 12px rgba(201,166,107,0)}}
+.ba-wrap{max-width:720px;width:100%;margin:24px auto 0;display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center}
+.ba-title{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:26px;letter-spacing:-.01em}
+.ba-sub{margin:0;color:#4A5568;font-size:15px}
+.ba-note{margin:0;color:#4A5568;font-size:13px}
+.ba{position:relative;width:100%;margin-top:10px;border:1.5px solid #0F1B2D;border-radius:14px;overflow:hidden;text-align:left;background:#FAF6EC;user-select:none;-webkit-user-select:none}
+.ba-layer{padding:44px 0 6px;background:#FAF6EC}
+.ba-before{position:absolute;inset:0;background:#EEF0F3;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.ba-row{display:grid;grid-template-columns:33% 29% 38%;padding:11px 12px;font-size:12.5px;border-top:1px solid #E3E6EB;min-height:18px;color:#0F1B2D;font-weight:500}
+.ba-row span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:6px}
+.ba-head{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#4A5568;font-weight:600;border-top:0}
+.ba-before .ba-row{color:#5B6472;font-weight:400;font-family:ui-monospace,Menlo,monospace;font-size:12px;border-top-color:#DADDE3}
+.ba-before .ba-head{font-family:inherit;font-size:11px}
+.ba-after .ba-row:last-child{color:#4A5568;font-style:italic;display:block}
+.ba-warn{color:#7D5F33;font-weight:600}
+.ba-chip{position:absolute;top:10px;left:12px;background:#0F1B2D;color:#FFFFFF;font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;letter-spacing:.04em}
+.ba-chip-r{left:auto;right:12px;background:#7D5F33}
+.ba-handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:#0F1B2D;pointer-events:none}
+.ba-handle i{position:absolute;top:50%;left:50%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:#0F1B2D;box-shadow:0 4px 12px rgba(15,27,45,.3)}
+.ba-handle i:before,.ba-handle i:after{content:"";position:absolute;top:50%;width:8px;height:8px;border:solid #FFFFFF;border-width:0 0 2px 2px;margin-top:-5px}
+.ba-handle i:before{left:9px;transform:rotate(45deg)}.ba-handle i:after{right:9px;transform:rotate(-135deg)}
+.ba-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;-webkit-appearance:none;appearance:none}
+.ba-range:focus-visible + .x{outline:none}
+</style>
+<style>
+.fq-list{border-top:1px solid #D5DAE3}
+.fq{border-bottom:1px solid #D5DAE3}
+.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 4px;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;min-height:44px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary svg{flex:none;transition:transform .3s ease}
+.fq[open] summary svg{transform:rotate(45deg)}
+.fq p{margin:0;padding:0 40px 24px 4px;color:#4A5568;font-size:16px}
+@media (prefers-reduced-motion: no-preference){.fq[open] p{animation:fqIn .35s ease}}
+@keyframes fqIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+</style>
+<style>
+.ph{color:#7D5F33;background:rgba(201,166,107,.18);padding:1px 6px;border-radius:4px;font-size:.9em;font-weight:500;font-style:normal}
+.rp{flex:1 1 320px;max-width:520px;background:#FAF6EC;color:#0F1B2D;border-radius:14px;padding:22px 20px;display:flex;flex-direction:column;gap:18px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.rp .ph{background:rgba(201,166,107,.22)}
+.rp-top{display:flex;justify-content:space-between;gap:12px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4A5568;font-weight:600;border-bottom:1px solid #E3E6EB;padding-bottom:12px}
+.rp-kpis{display:flex;gap:10px}
+.rp-kpis div{flex:1;background:#F3ECDC;border-radius:10px;padding:12px 8px;display:flex;flex-direction:column;gap:4px;text-align:center}
+.rp-kpis b{font-family:'Space Grotesk',sans-serif;font-size:18px}.rp-kpis span{font-size:11.5px;color:#4A5568;line-height:1.3}
+.rp-line{display:flex;flex-direction:column;gap:6px}
+.rp-l{font-size:13px;font-weight:600}
+.rp-bars{display:flex;flex-direction:column;gap:5px}
+.rp-bar{position:relative;height:22px;background:#EEF0F3;border-radius:5px;overflow:hidden}
+.rp-bar i{position:absolute;left:0;top:0;bottom:0;width:var(--w);border-radius:5px}
+.rp-b1 i{background:#AAB3C2}.rp-b2 i{background:#0F1B2D}
+.rp-bar em{position:absolute;right:8px;top:0;line-height:22px;font-size:11.5px;font-style:normal;color:#0F1B2D;font-weight:500}
+.rp-b2 em{color:#0F1B2D;background:rgba(250,246,236,.85);padding:0 5px;border-radius:4px;line-height:18px;top:2px}
+.rp-foot{font-size:13px;color:#4A5568;border-top:1px solid #E3E6EB;padding-top:12px}
+.sd{margin:0;background:#FAF6EC;border:1px solid #E3E6EB;border-radius:12px;overflow:hidden}
+.sd-row{display:flex;flex-wrap:wrap;gap:4px 24px;padding:18px 20px;border-top:1px solid #E3E6EB}.sd-row:first-child{border-top:0}
+.sd dt{flex:0 0 220px;font-weight:600;font-size:15px}.sd dd{flex:1 1 300px;margin:0;color:#4A5568;font-size:15px}
+.dc{flex:1 1 300px;background:#FAF6EC;border:1px solid #E3E6EB;border-radius:12px;padding:20px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.dc svg{flex:none}.dc div{flex:1 1 180px}
+.dc h4{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:17px}.dc p{margin:2px 0 0;color:#4A5568;font-size:14px}
+.dc a{text-decoration:none;border:1.5px solid #0F1B2D;border-radius:8px;padding:11px 16px;font-weight:500;font-size:14px}
+.id{flex:1 1 340px;margin:0;border:1px solid #E3E6EB;border-radius:12px;overflow:hidden;align-self:flex-start}
+.id div{display:flex;flex-wrap:wrap;gap:2px 16px;padding:15px 18px;border-top:1px solid #E3E6EB}.id div:first-child{border-top:0}
+.id dt{flex:0 0 170px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:#4A5568;font-weight:600;padding-top:2px}
+.id dd{flex:1 1 180px;margin:0;font-size:15px}
+@media (prefers-reduced-motion: no-preference){
+.js .rp .rp-bar i{width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.js .rp.in .rp-bar i{width:var(--w)}
+.js .rp.in .rp-b2 i{transition-delay:.45s}
+}
+</style>
 </head>
 <body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0F1B2D; background:#FAF6EC; font-size: 17px; line-height: 1.55">
 
-
-<!-- NAV -->
-<nav class="ark-nav">
-  <a href="index.html" class="ark-brand" aria-label="Arkneys Agency - Accueil">
-    <svg class="ark-brand-symbol" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <image href="logo-arkneys.png" x="0" y="0" width="100" height="100"/>
-    </svg>
-    <span class="ark-brand-text">
-      <span data-i18n="brand">Arkneys</span><span style="color:var(--ark-cyan-light);margin-left:4px">Agency</span>
-    </span>
-  </a>
-  
-  <div class="ark-nav-links">
-    <a class="ark-nav-link active" href="index.html" data-i18n="nav.home">Accueil</a>
-    <a class="ark-nav-link" href="offre.html" data-i18n="nav.agents">Offre</a>
-    <a class="ark-nav-link" href="secteurs.html" data-i18n="nav.sectors">Secteurs</a>
-    <a class="ark-nav-link" href="a-propos.html" data-i18n="nav.about">À propos</a>
-    <a class="ark-nav-link" href="contact.html" data-i18n="nav.contact">Contact</a>
-  </div>
-  
-  <div class="ark-nav-right">
-    <div class="ark-lang-switch" style="display:flex;align-items:center;gap:7px;margin-right:14px"><span style="color:#b8925a;text-decoration:none;font-size:12px;letter-spacing:1px;font-weight:700">FR</span><span style="color:#4a463f;font-size:12px">/</span><a href="en/index.html" style="color:#9a958b;text-decoration:none;font-size:12px;letter-spacing:1px" hreflang="en">EN</a><span style="color:#4a463f;font-size:12px">/</span><a href="de/index.html" style="color:#9a958b;text-decoration:none;font-size:12px;letter-spacing:1px" hreflang="de">DE</a></div>
-    <a href="contact.html" class="ark-btn-primary" data-i18n="nav.cta">Réserver un Audit</a>
-  </div>
+<!-- Navigation -->
+<header style="border-bottom: 1px solid #E3E6EB">
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
+<a href="#top" style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; text-decoration: none; color: #0F1B2D; letter-spacing: -0.01em">Arkneys</a>
+<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 15px">
+<a href="#services" style="text-decoration: none; padding: 12px 0">Services</a>
+<a href="#fonctionnement" style="text-decoration: none; padding: 12px 0">Fonctionnement</a>
+<a href="#securite" style="text-decoration: none; padding: 12px 0">Sécurité</a>
+<a href="#studio" style="text-decoration: none; padding: 12px 0">Le studio</a>
+<a href="#faq" style="text-decoration: none; padding: 12px 0">Questions</a>
+<a href="#contact" style="text-decoration: none; padding: 12px 0">Contact</a>
+<a href="#contact" style="text-decoration: none; background: #0F1B2D; color: #FFFFFF; padding: 12px 20px; border-radius: 8px; font-weight: 500">Demander une démonstration</a>
 </nav>
+</div>
+</header>
 
-
-
-<main class="ark-page">
-
-<section class="ark-section-pad" style="padding-top:120px;padding-bottom:60px">
-  <div class="ark-container">
-    <h1 class="ark-h1 fade-up" style="margin:32px 0 24px;max-width:880px;text-wrap:balance">
-      <span data-i18n="home.hero.h1_part1">Votre base client.</span><br><span data-i18n="home.hero.h1_part2">Structurée, fiabilisée,</span> <span style="color:var(--ark-cyan-light)" data-i18n="home.hero.h1_part3">exploitable</span>.
-    </h1>
-    <p class="ark-lead fade-up" data-i18n="home.hero.lead" style="margin-bottom:20px">Des années de données clients dispersées, en doublon ou incomplètes. Nous les consolidons, les classons selon vos critères et identifions les informations manquantes. Vos équipes valident chaque étape. Tout reste dans votre infrastructure ; un accord de traitement des données (DPA) est signé avant tout démarrage.</p>
-    <p class="ark-lead fade-up" data-i18n="home.hero.answer" style="margin-bottom:36px;font-size:15px;color:var(--ark-text-dim)">Arkneys Agency est un studio IA suisse qui structure et classe la base client des banques privées, des gérants de fortune indépendants et des family offices. Arkneys ne prend aucune décision d'investissement ni de conformité : l'agent prépare, vos équipes décident.</p>
-    <div class="fade-up" style="display:flex;gap:12px;flex-wrap:wrap">
-      <a href="contact.html" class="ark-btn-primary" data-i18n="home.hero.cta1">Réserver un audit</a>
-      <a href="offre.html" class="ark-btn-secondary" data-i18n="home.hero.cta2">Voir l'offre</a>
-    </div>
-  </div>
+<!-- Hero -->
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 88px; display: flex; flex-direction: column; gap: 28px; align-items: flex-start">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: #7D5F33">Gestion de fortune suisse</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(38px, 6vw, 68px); line-height: 1.05; letter-spacing: -0.02em; max-width: 900px">Vos dossiers clients, traités de bout en bout.</h1>
+<p style="margin: 0; font-size: 20px; color: #4A5568; max-width: 680px">Arkneys prend en charge la remise en ordre de votre base client et la préparation de vos revues de dossiers. Un agent prépare, vos équipes décident. Tout est traité et hébergé en Suisse.</p>
+<a href="#contact" style="text-decoration: none; background: #0F1B2D; color: #FFFFFF; padding: 16px 28px; border-radius: 8px; font-weight: 500; font-size: 17px">Demander une démonstration</a>
 </section>
 
-<!-- BANDE DE CONFIANCE -->
-<section class="ark-section-pad" style="padding-top:0;padding-bottom:0" aria-label="Garanties">
-  <div class="ark-container">
-    <div class="fade-up" style="display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ark-border);border-bottom:1px solid var(--ark-border);background:rgba(17,24,36,0.6)">
-      <div style="display:flex;flex-direction:column;gap:6px;padding:28px 24px;border-left:1px solid var(--ark-border)">
-        <div style="font-size:15px;font-weight:600;color:var(--ark-text)">Siège à Zurich</div>
-        <div style="font-size:13px;line-height:1.5;color:var(--ark-text-dim)">Fondée en 2025</div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:6px;padding:28px 24px;border-left:1px solid var(--ark-border)">
-        <div style="font-size:15px;font-weight:600;color:var(--ark-text)">Installation chez vous</div>
-        <div style="font-size:13px;line-height:1.5;color:var(--ark-text-dim)">L'agent fonctionne dans votre infrastructure</div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:6px;padding:28px 24px;border-left:1px solid var(--ark-border)">
-        <div style="font-size:15px;font-weight:600;color:var(--ark-text)">DPA signé</div>
-        <div style="font-size:13px;line-height:1.5;color:var(--ark-text-dim)">Avant tout démarrage, nLPD et RGPD</div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:6px;padding:28px 24px;border-left:1px solid var(--ark-border)">
-        <div style="font-size:15px;font-weight:600;color:var(--ark-text)">Aucune décision automatisée</div>
-        <div style="font-size:13px;line-height:1.5;color:var(--ark-text-dim)">L'agent prépare, vos équipes décident</div>
-      </div>
-    </div>
-  </div>
+<!-- Services -->
+<section id="services" style="background: #F3ECDC">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: #7D5F33">Services</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em; max-width: 760px">Deux processus, pris en charge de A à Z.</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<article style="flex: 1 1 300px; background:#FAF6EC; border: 1px solid #E3E6EB; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"></path><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px">Structuration de base client</h3>
+<p style="margin: 0; color: #4A5568">Vos données clients dispersées sont consolidées, classées selon vos critères, et les informations manquantes signalées.</p>
+</article>
+<article style="flex: 1 1 300px; background:#FAF6EC; border: 1px solid #E3E6EB; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><path d="M14 3v6h6"></path><path d="M8.5 15l2.5 2.5 4.5-5"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px">Revue périodique de dossiers</h3>
+<p style="margin: 0; color: #4A5568">Vos dossiers en attente de revue sont complétés, vérifiés pièce par pièce et rendus prêts à valider par votre compliance.</p>
+</article>
+<article style="flex: 1 1 300px; background: #0F1B2D; color: #FFFFFF; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 16px; align-items: flex-start">
+<svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v8M8 12h8"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px">Un autre processus ?</h3>
+<p style="margin: 0; color: #D5DAE3">Décrivez-nous la tâche documentaire qui pèse sur vos équipes. Nous vous dirons si nous pouvons la prendre en charge.</p>
+<a href="#contact" style="text-decoration: none; color: #0F1B2D; background:#FAF6EC; padding: 12px 20px; border-radius: 8px; font-weight: 500; margin-top: auto">Nous écrire</a>
+</article>
+</div>
+</div>
 </section>
 
-<!-- OFFRE : 4 ÉTAPES -->
-<section class="ark-section-pad" style="padding-top:40px">
-  <div class="ark-container">
-    <h2 class="ark-h2 fade-up" style="max-width:680px;margin-bottom:48px;text-wrap:balance"><span data-i18n="home.agents.h2_part1">Une offre.</span><br><span data-i18n="home.agents.h2_part2">Quatre étapes.</span></h2>
-
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px" class="ark-services-grid">
-      <div class="fade-up">
-        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:600;color:var(--ark-cyan-light);letter-spacing:0;line-height:1;margin-bottom:16px">01</div>
-        <h3 class="ark-h3" style="font-size:18px">Audit de votre base client</h3>
-        <p style="color:var(--ark-text-mid);font-size:14px;line-height:1.6">Nous évaluons l'état réel de vos données : doublons, fiches incomplètes, informations réparties entre plusieurs systèmes.</p>
-      </div>
-      <div class="fade-up">
-        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:600;color:var(--ark-cyan-light);letter-spacing:0;line-height:1;margin-bottom:16px">02</div>
-        <h3 class="ark-h3" style="font-size:18px">Cadrage</h3>
-        <p style="color:var(--ark-text-mid);font-size:14px;line-height:1.6">Nous définissons avec vous les critères de classement, en cohérence avec vos exigences de conformité.</p>
-      </div>
-      <div class="fade-up">
-        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:600;color:var(--ark-cyan-light);letter-spacing:0;line-height:1;margin-bottom:16px">03</div>
-        <h3 class="ark-h3" style="font-size:18px">Structuration</h3>
-        <p style="color:var(--ark-text-mid);font-size:14px;line-height:1.6">L'agent classe la base client ; vos équipes valident.</p>
-      </div>
-      <div class="fade-up">
-        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:600;color:var(--ark-cyan-light);letter-spacing:0;line-height:1;margin-bottom:16px">04</div>
-        <h3 class="ark-h3" style="font-size:18px">Suivi</h3>
-        <p style="color:var(--ark-text-mid);font-size:14px;line-height:1.6">Chaque nouvelle fiche est classée au fil de l'eau : votre base client reste fiable dans la durée.</p>
-      </div>
-    </div>
-    <p class="ark-lead fade-up" style="margin-top:40px">Un premier lot de votre base client structuré en quatre semaines. Le calendrier complet est arrêté lors de l'audit, en fonction du volume de votre base.</p>
-  </div>
+<!-- Fonctionnement -->
+<section id="fonctionnement" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: #7D5F33">En détail</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em; max-width: 760px">Le parcours d'un dossier client.</h2>
+</div>
+<div class="vl" id="vl">
+<div class="vl-stage" role="img" aria-label="Les documents entrent dans un coffre hébergé en Suisse, y sont traités, puis ressortent rangés sans jamais quitter la Suisse.">
+<div class="vl-frame"></div>
+<span class="vl-tag"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Hébergement suisse</span>
+<div class="vl-safe">
+<svg class="vl-dial" aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#C9A66B" stroke-width="2.5" stroke-linecap="round"><circle cx="32" cy="32" r="22"></circle><circle cx="32" cy="32" r="5" fill="#C9A66B"></circle><path d="M32 4v12M32 48v12M4 32h12M48 32h12"></path></svg>
+<span class="vl-warn" aria-hidden="true">!</span>
+<svg class="vl-ok" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="#C9A66B" stroke="#0F1B2D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="11" stroke="none"></circle><path d="M7.5 12.5l3 3 6-6.5" fill="none"></path></svg>
+</div>
+<span class="vl-miss" aria-hidden="true">!</span>
+<span class="vl-doc" style="--sx:8%;--sy:52px;--sr:-15deg;--tx:6%;transition-delay:0ms"><i></i><i></i><i></i></span><span class="vl-doc" style="--sx:27%;--sy:92px;--sr:10deg;--tx:21.5%;transition-delay:110ms"><i></i><i></i><i></i></span><span class="vl-doc" style="--sx:46%;--sy:48px;--sr:-6deg;--tx:37%;transition-delay:220ms"><i></i><i></i><i></i></span><span class="vl-doc" style="--sx:64%;--sy:96px;--sr:17deg;--tx:52.5%;transition-delay:80ms"><i></i><i></i><i></i></span><span class="vl-doc" style="--sx:80%;--sy:56px;--sr:-11deg;--tx:68%;transition-delay:190ms"><i></i><i></i><i></i></span>
+<p class="vl-cap" aria-hidden="true"><span class="c0">Vos documents, tels qu'ils sont</span><span class="c1">Lecture et classement, en Suisse</span><span class="c2">Contrôle selon vos règles</span><span class="c3">Validation par vos équipes</span><span class="c4">Rien n'est sorti de Suisse</span></p>
+</div>
+<ol class="vl-steps"><li class="vl-step"><span class="vl-n">01</span><div><h3>Réception</h3><p>Vos dossiers et pièces sont repris tels qu'ils existent, quel que soit leur format.</p></div></li><li class="vl-step"><span class="vl-n">02</span><div><h3>Extraction et classement</h3><p>Chaque document est lu, puis rangé selon vos propres catégories.</p></div></li><li class="vl-step"><span class="vl-n">03</span><div><h3>Contrôle selon vos règles</h3><p>Chaque dossier est comparé à vos critères. Les pièces manquantes ou périmées sont signalées.</p></div></li><li class="vl-step"><span class="vl-n">04</span><div><h3>Validation humaine</h3><p>Vos équipes relisent et tranchent. Aucune décision n'est prise automatiquement.</p></div></li><li class="vl-step"><span class="vl-n">05</span><div><h3>Restitution</h3><p>Vous recevez des dossiers complets et un état chiffré de votre base, avant et après.</p></div></li></ol>
+</div>
+<div class="ba-wrap">
+<h3 class="ba-title">Votre base, avant et après.</h3>
+<p class="ba-sub">Faites glisser le curseur pour comparer.</p>
+<div class="ba" id="ba" style="--pos:50%">
+<div class="ba-layer ba-after"><span class="ba-chip ba-chip-r">Après</span><div class="ba-row ba-head"><span>Client</span><span>Catégorie</span><span>Statut</span></div><div class="ba-row "><span>Client 0147</span><span>Résident CH</span><span>Complet</span></div><div class="ba-row "><span>Client 0148</span><span>Non-résident</span><span class="ba-warn">Pièce manquante</span></div><div class="ba-row "><span>Client 0149</span><span>Résident CH</span><span>Complet</span></div><div class="ba-row "><span>Client 0150</span><span>Société</span><span>Complet</span></div><div class="ba-row "><span>1 doublon fusionné</span><span></span><span></span></div></div>
+<div class="ba-layer ba-before" aria-hidden="true"><span class="ba-chip">Avant</span><div class="ba-row ba-head"><span>Client</span><span>Catégorie</span><span>Statut</span></div><div class="ba-row "><span>client 147</span><span>?</span><span>—</span></div><div class="ba-row "><span>0147 (doublon)</span><span>privé ??</span><span>à vérifier</span></div><div class="ba-row "><span>Client148</span><span>—</span><span>—</span></div><div class="ba-row "><span>0149 / ancien</span><span>non classé</span><span>pièce ?</span></div><div class="ba-row "><span>client 150</span><span>—</span><span>—</span></div></div>
+<span class="ba-handle" aria-hidden="true"><i></i></span>
+<input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Comparer la base avant et après">
+</div>
+<p class="ba-note">Exemple illustratif. Vos propres critères remplacent ces catégories.</p>
+</div>
 </section>
 
-<!-- SECTEURS -->
-<section class="ark-section-pad">
-  <div class="ark-container">
-    <h2 class="ark-h2 fade-up" style="max-width:640px;margin-bottom:48px"><span data-i18n="home.sectors.h2_part1">Calibré pour</span><br><span data-i18n="home.sectors.h2_part2">votre secteur.</span></h2>
-
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
-      <a href="secteurs.html#banques" class="ark-card ark-card-clickable fade-up" style="padding:28px">
-        <iconify-icon icon="lucide:landmark" width="32" style="color:var(--ark-cyan-light);margin-bottom:16px"></iconify-icon>
-        <h3 class="ark-h3" style="font-size:18px">Banques privées</h3>
-        <p style="color:var(--ark-text-mid);line-height:1.6;font-size:13px">Des bases clients constituées au fil des années, remises en ordre dans le strict respect du secret bancaire.</p>
-      </a>
-      <a href="gestion-fortune.html" class="ark-card ark-card-clickable fade-up" style="padding:28px">
-        <iconify-icon icon="lucide:briefcase" width="32" style="color:var(--ark-cyan-light);margin-bottom:16px"></iconify-icon>
-        <h3 class="ark-h3" style="font-size:18px">Gérants de fortune indépendants</h3>
-        <p style="color:var(--ark-text-mid);line-height:1.6;font-size:13px">Moins de temps consacré à l'administratif, des dossiers complets avant chaque contrôle.</p>
-      </a>
-      <a href="secteurs.html#family-offices" class="ark-card ark-card-clickable fade-up" style="padding:28px">
-        <iconify-icon icon="lucide:users" width="32" style="color:var(--ark-cyan-light);margin-bottom:16px"></iconify-icon>
-        <h3 class="ark-h3" style="font-size:18px">Multi-family offices</h3>
-        <p style="color:var(--ark-text-mid);line-height:1.6;font-size:13px">Une vision claire de chaque famille, de ses entités et de ses documents.</p>
-      </a>
-    </div>
-  </div>
+<!-- Rapidité sans compromis -->
+<section style="background: #0F1B2D; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: #D9B982">Pourquoi Arkneys</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em">La vitesse, sans rien céder sur la rigueur.</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<span style="border: 1px solid #5B6A82; border-radius: 999px; padding: 8px 14px; font-size: 14px">Hébergé en Suisse</span>
+<span style="border: 1px solid #5B6A82; border-radius: 999px; padding: 8px 14px; font-size: 14px">Validation humaine</span>
+</div>
+</div>
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 21px">Le retard se résorbe</h3>
+<p style="margin: 0; color: #D5DAE3">Les tâches répétitives de lecture et de classement sont préparées par l'agent. Vos collaborateurs se concentrent sur les cas qui demandent un jugement.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 21px">Vos conseillers retrouvent du temps client</h3>
+<p style="margin: 0; color: #D5DAE3">Moins d'heures passées à courir après des pièces et à ressaisir des informations.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 21px">Un résultat mesurable</h3>
+<p style="margin: 0; color: #D5DAE3">Un état chiffré de la base avant et après le projet, puis un reporting trimestriel.</p>
+</div>
+</div>
+</div>
 </section>
 
-<!-- 4 ENGAGEMENTS -->
-<section class="ark-section-pad" style="background:rgba(11,16,24,0.55);border-top:1px solid var(--ark-border);border-bottom:1px solid var(--ark-border)">
-  <div class="ark-container">
-    <h2 class="ark-h2 fade-up" style="max-width:680px"><span data-i18n="home.engagements.h2_part1">Quatre engagements</span><br><span data-i18n="home.engagements.h2_part2">qui vous protègent.</span></h2>
-    
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:48px" class="ark-services-grid">
-      <div class="fade-up">
-        <iconify-icon icon="lucide:shield-check" width="24" style="color:var(--ark-cyan-light);margin-bottom:12px"></iconify-icon>
-        <h3 style="font-size:14px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:var(--ark-text);margin:0 0 8px" data-i18n="engagement.sovereignty">Souveraineté</h3>
-        <p style="color:var(--ark-text-mid);font-size:13px;line-height:1.6;margin:0">Installation dans votre propre infrastructure. Vos données ne quittent pas vos serveurs.</p>
-      </div>
-      <div class="fade-up">
-        <iconify-icon icon="lucide:scale" width="24" style="color:var(--ark-cyan-light);margin-bottom:12px"></iconify-icon>
-        <h3 style="font-size:14px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:var(--ark-text);margin:0 0 8px" data-i18n="engagement.compliance">Conformité</h3>
-        <p style="color:var(--ark-text-mid);font-size:13px;line-height:1.6;margin:0">DPA signé avant tout démarrage. nLPD + RGPD. Auditable par le PFPDT.</p>
-      </div>
-      <div class="fade-up">
-        <iconify-icon icon="lucide:lock" width="24" style="color:var(--ark-cyan-light);margin-bottom:12px"></iconify-icon>
-        <h3 style="font-size:14px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:var(--ark-text);margin:0 0 8px" data-i18n="engagement.discretion">Discrétion</h3>
-        <p style="color:var(--ark-text-mid);font-size:13px;line-height:1.6;margin:0">Confidentialité bancaire. Aucun client cité sans accord écrit.</p>
-      </div>
-      <div class="fade-up">
-        <iconify-icon icon="lucide:bar-chart-3" width="24" style="color:var(--ark-cyan-light);margin-bottom:12px"></iconify-icon>
-        <h3 style="font-size:14px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:var(--ark-text);margin:0 0 8px" data-i18n="engagement.measurable">Mesurable</h3>
-        <p style="color:var(--ark-text-mid);font-size:13px;line-height:1.6;margin:0">Un état chiffré de votre base client avant et après le projet : doublons, fiches incomplètes, fiches classées. Reporting trimestriel.</p>
-      </div>
-    </div>
-  </div>
+<!-- Repères de confiance -->
+<section aria-label="Repères" style="border-bottom: 1px solid #E3E6EB">
+<div style="max-width: 1200px; margin: 0 auto; padding: 36px 24px; display: flex; flex-wrap: wrap; gap: 16px 48px; justify-content: space-between; font-size: 15px; color: #4A5568">
+<span>Siège à Zurich</span>
+<span>Fondée en 2025</span>
+<span>Hébergement en Suisse</span>
+<span>Accord de traitement des données signé</span>
+<span>Français · English · Deutsch</span>
+</div>
 </section>
 
-<!-- CTA -->
-<section class="ark-section-pad" style="text-align:center">
-  <div class="ark-container" style="max-width:720px">
-    <h2 class="ark-h2 fade-up" data-i18n="home.cta.h2">Démarrer une conversation.</h2>
-    <p class="ark-lead fade-up" style="margin:24px auto 40px">Décrivez-nous l'état actuel de votre base client et vos objectifs. Nous vous répondons sous 24 heures avec une proposition d'entretien de cadrage de 30 minutes.</p>
-    <div class="fade-up" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-      <a href="contact.html" class="ark-btn-primary">Réserver un échange</a>
-      <a href="https://wa.me/41783520697?text=Bonjour%20ibrahim%2C" target="_blank" rel="noopener" class="ark-btn-secondary">
-        <iconify-icon icon="mdi:whatsapp" width="16"></iconify-icon>
-        WhatsApp
-      </a>
-    </div>
-  </div>
+<!-- Comparaison -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: #7D5F33">Simplifié</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em; max-width: 720px">Une autre façon d'externaliser.</h2>
+</div>
+<a href="#contact" style="text-decoration: none; background: #0F1B2D; color: #FFFFFF; padding: 14px 24px; border-radius: 8px; font-weight: 500">Demander une démonstration</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 320px; border: 1px solid #E3E6EB; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px; color: #4A5568">Prestataire traditionnel</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px; color: #4A5568">
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A5568" stroke-width="2" stroke-linecap="round" style="flex: none; margin-top: 3px"><path d="M6 12h12"></path></svg><span>Lieu de traitement des données rarement précisé</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A5568" stroke-width="2" stroke-linecap="round" style="flex: none; margin-top: 3px"><path d="M6 12h12"></path></svg><span>Facturation au temps passé</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A5568" stroke-width="2" stroke-linecap="round" style="flex: none; margin-top: 3px"><path d="M6 12h12"></path></svg><span>Calendrier difficile à prévoir</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A5568" stroke-width="2" stroke-linecap="round" style="flex: none; margin-top: 3px"><path d="M6 12h12"></path></svg><span>Peu de visibilité sur l'avancement</span></li>
+</ul>
+</div>
+<div style="flex: 1 1 320px; border: 2px solid #0F1B2D; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px">Arkneys</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px">
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Données traitées et hébergées en Suisse</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Prix sur devis, fixé avant le début du projet</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>Premier lot livré en quatre semaines</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>État chiffré avant et après, reporting trimestriel</span></li>
+</ul>
+</div>
+</div>
 </section>
 
-</main>
+<!-- Audit -->
+<section id="audit">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px 88px; display: flex; flex-direction: column; gap: 36px">
+<div style="border: 2px solid #0F1B2D; border-radius: 18px; padding: 40px 28px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: #7D5F33">Pour commencer</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em; max-width: 760px">Un audit de votre base, offert et sans engagement.</h2>
+<p style="margin: 0; color: #4A5568; max-width: 640px">Avant tout projet, nous regardons l'état réel de votre base client. Vous repartez avec un diagnostic écrit, que vous travailliez ensuite avec nous ou non.</p>
+</div>
+<a href="#contact" style="text-decoration: none; background: #0F1B2D; color: #FFFFFF; padding: 16px 28px; border-radius: 8px; font-weight: 500">Réserver un audit</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px">
+<div style="flex: 1 1 240px; border-top: 3px solid #0F1B2D; padding-top: 18px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: #7D5F33">01</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 19px">Un état des lieux chiffré</h3><p style="margin: 0; color: #4A5568; font-size: 15px">Nombre de fiches, taux de fiches incomplètes, doublons repérés, pièces manquantes.</p></div><div style="flex: 1 1 240px; border-top: 3px solid #0F1B2D; padding-top: 18px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: #7D5F33">02</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 19px">Les points à traiter en priorité</h3><p style="margin: 0; color: #4A5568; font-size: 15px">Les catégories de dossiers où le retard ou le désordre pèse le plus sur vos équipes.</p></div><div style="flex: 1 1 240px; border-top: 3px solid #0F1B2D; padding-top: 18px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: #7D5F33">03</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 19px">Une proposition datée</h3><p style="margin: 0; color: #4A5568; font-size: 15px">Le périmètre, le calendrier et le prix du projet, pour décider en connaissance de cause.</p></div>
+</div>
+<p style="margin: 0; color: #4A5568; font-size: 14px">Résultat de l'audit remis sous 10 jours ouvrés. Un accord de traitement des données est signé avant de commencer.</p>
+</div>
+</div>
+</section>
 
-<footer class="ark-footer">
-  <div class="ark-footer-grid">
-    <div>
-      <a href="index.html" class="ark-brand" style="margin-bottom:16px">
-        <svg class="ark-brand-symbol" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <image href="logo-arkneys.png" x="0" y="0" width="100" height="100"/>
-        </svg>
-        <span class="ark-brand-text">Arkneys<span style="color:var(--ark-cyan-light);margin-left:4px">Agency</span></span>
-      </a>
-      <p style="font-size:13px;color:var(--ark-text-mid);line-height:1.6;margin:16px 0 0;max-width:300px" data-i18n="footer.about">Studio IA suisse pour la gestion de fortune — banques privées, gérants indépendants, family offices. Constituée le 9 janvier 2025 · Siège Zurich.</p>
-    </div>
-    
-    <div>
-      <div class="ark-footer-col-title" data-i18n="footer.solution">Offre</div>
-      <a href="offre.html" class="ark-footer-link">L'offre</a>
-      <a href="offre.html#methode" class="ark-footer-link">Méthode</a>
-    </div>
-    
-    <div>
-      <div class="ark-footer-col-title" data-i18n="footer.sectors">Secteurs</div>
-      <a href="secteurs.html#banques" class="ark-footer-link">Banques privées</a>
-      <a href="gestion-fortune.html" class="ark-footer-link">Gérants indépendants</a>
-      <a href="secteurs.html#family-offices" class="ark-footer-link">Family offices</a>
-    </div>
-    
-    <div>
-      <div class="ark-footer-col-title" data-i18n="footer.company">Entreprise</div>
-      <a href="a-propos.html" class="ark-footer-link">À propos</a>
-      <a href="a-propos.html#engagements" class="ark-footer-link">Engagements</a>
-      <a href="contact.html" class="ark-footer-link">Contact</a>
-      <a href="https://wa.me/41783520697?text=Bonjour%20ibrahim%2C" target="_blank" rel="noopener" class="ark-footer-link">WhatsApp</a>
-    </div>
-    
-    <div>
-      <div class="ark-footer-col-title" data-i18n="footer.legal">Légal</div>
-      <span class="ark-footer-link" onclick="openModal('legal')" data-i18n="footer.mentions">Mentions légales</span>
-      <span class="ark-footer-link" onclick="openModal('privacy')" data-i18n="footer.privacy">Confidentialité</span>
-    </div>
-  </div>
-  
-  <div class="ark-footer-bottom">
-    <div data-i18n="footer.copyright">© 2026 Arkneys Agency · Tous droits réservés</div>
-    <div>contact@arkneysagency.ch · arkneysagency.ch</div>
-  </div>
+<!-- Livrable -->
+<section id="livrable" style="background: #0F1B2D; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: #D9B982">Ce que vous recevez</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em">Un rapport, pas une promesse.</h2>
+<p style="margin: 0; color: #D5DAE3">À la fin du projet, vous recevez un état écrit de votre base : ce qui a été trouvé, ce qui a été corrigé, ce qui reste à décider par vos équipes.</p>
+<p style="margin: 0; color: #D5DAE3; font-size: 14px">Exemple illustratif : les chiffres affichés sont fictifs. Les vôtres seront ceux de votre propre base.</p>
+</div>
+<div class="rp" role="img" aria-label="Aperçu du rapport d'état de la base, avec des barres avant et après pour les fiches complètes, les fiches classées et les pièces présentes.">
+<div class="rp-top"><span>État de la base client</span><span>Exemple illustratif, données fictives</span></div>
+<div class="rp-kpis"><div><b>1 240</b><span>fiches analysées</span></div><div><b>86</b><span>doublons fusionnés</span></div><div><b>312</b><span>pièces manquantes signalées</span></div></div>
+<div class="rp-line"><span class="rp-l">Fiches complètes</span><div class="rp-bars"><div class="rp-bar rp-b1"><i style="--w:38%"></i><em>Avant 38 %</em></div><div class="rp-bar rp-b2"><i style="--w:88%"></i><em>Après 88 %</em></div></div></div><div class="rp-line"><span class="rp-l">Fiches classées</span><div class="rp-bars"><div class="rp-bar rp-b1"><i style="--w:22%"></i><em>Avant 22 %</em></div><div class="rp-bar rp-b2"><i style="--w:100%"></i><em>Après 100 %</em></div></div></div><div class="rp-line"><span class="rp-l">Pièces à jour</span><div class="rp-bars"><div class="rp-bar rp-b1"><i style="--w:46%"></i><em>Avant 46 %</em></div><div class="rp-bar rp-b2"><i style="--w:82%"></i><em>Après 82 %</em></div></div></div>
+<div class="rp-foot">Dossiers restant à trancher par vos équipes : 149</div>
+</div>
+</div>
+</section>
+
+<!-- Sécurité -->
+<section id="securite" style="background: #F3ECDC">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: #7D5F33">Sécurité</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em; max-width: 760px">Vos données ne quittent pas la Suisse.</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 280px; background:#FAF6EC; border: 1px solid #E3E6EB; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 19px">Souveraineté</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">L'agent tourne en Suisse, chez un hébergeur suisse. Aucune donnée client n'est transférée à l'étranger.</p>
+</div>
+<div style="flex: 1 1 280px; background:#FAF6EC; border: 1px solid #E3E6EB; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><path d="M14 3v6h6"></path><path d="M8 14h8M8 17h5"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 19px">Cadre contractuel</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">Un accord de traitement des données est signé avant tout démarrage.</p>
+</div>
+<div style="flex: 1 1 280px; background:#FAF6EC; border: 1px solid #E3E6EB; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 19px">Décision humaine</h3>
+<p style="margin: 0; color: #4A5568; font-size: 15px">L'agent prépare, vos équipes décident. Aucune décision automatisée sur un client.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Sécurité en détail -->
+<section id="securite-detail" style="background: #F3ECDC">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px 88px; display: flex; flex-direction: column; gap: 28px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 26px; letter-spacing: -0.01em">La sécurité, en détail.</h3>
+<dl class="sd">
+<div class="sd-row"><dt>Où tourne l'agent</dt><dd>En Suisse, sur l'infrastructure de l'hébergeur suisse Infomaniak.</dd></div><div class="sd-row"><dt>Quel modèle est utilisé</dt><dd>Un modèle ouvert, hébergé en Suisse par Infomaniak. Selon ses conditions, les requêtes ne sont ni conservées ni utilisées pour entraîner des modèles.</dd></div><div class="sd-row"><dt>Qui accède à quoi</dt><dd>Arkneys conserve un accès technique pour la maintenance, encadré par contrat.</dd></div><div class="sd-row"><dt>Qui décide</dt><dd>Vos équipes. L'agent prépare, classe et signale ; il ne prend aucune décision sur un client.</dd></div><div class="sd-row"><dt>Cadre contractuel</dt><dd>Un accord de traitement des données et un accord de confidentialité sont signés avant tout démarrage.</dd></div><div class="sd-row"><dt>À la fin du projet</dt><dd>Tous les accès d'Arkneys sont supprimés. L'agent est désinstallé sur demande.</dd></div><div class="sd-row"><dt>Sous-traitants</dt><dd>Infomaniak Network SA, hébergeur suisse.</dd></div>
+</dl>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div class="dc"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><path d="M14 3v6h6"></path><path d="M12 12v6M9.5 15.5L12 18l2.5-2.5"></path></svg><div><h4>Accord de traitement des données</h4><p>Notre modèle, à faire relire par votre service juridique.</p></div><a href="#contact">Disponible sur demande</a></div>
+<div class="dc"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><path d="M14 3v6h6"></path><path d="M12 12v6M9.5 15.5L12 18l2.5-2.5"></path></svg><div><h4>Accord de confidentialité</h4><p>Signé avant le premier échange sur vos données.</p></div><a href="#contact">Disponible sur demande</a></div>
+</div>
+</div>
+</section>
+
+<!-- Studio -->
+<section id="studio">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 0; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: #7D5F33">Le studio</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em; max-width: 760px">Qui est derrière Arkneys.</h2>
+<p style="margin: 0; color: #4A5568">Arkneys est un studio suisse fondé en 2025 à Zurich. Nous travaillons pour un seul secteur, la gestion de fortune, et sur un seul sujet : la qualité des données et des dossiers clients.</p>
+<blockquote style="margin: 8px 0 0; padding: 4px 0 4px 20px; border-left: 3px solid #7D5F33; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; line-height: 1.3; color: #0F1B2D">Un détail oublié, dans un palace, c'est un client perdu. Dans un dossier, c'est un risque.</blockquote>
+<p style="margin: 0; color: #4A5568">Arkneys est né après plusieurs années passées au sein de palaces, en Suisse, en France et à Monaco. Nous en avons gardé l'exigence : la précision, la discrétion et un travail irréprochable.</p>
+</div>
+<dl class="id">
+<div><dt>Raison sociale</dt><dd>Arkneysagency by Ghommiss, entreprise individuelle</dd></div>
+<div><dt>Siège</dt><dd>Hitzigweg 13, 8032 Zurich, Suisse</dd></div>
+<div><dt>Registre du commerce</dt><dd>IDE CHE-291.307.373, inscrite le 9 janvier 2025</dd></div>
+<div><dt>Responsable</dt><dd>Ibrahim Ghommiss, fondateur</dd></div>
+<div><dt>Contact</dt><dd><a href="mailto:contact@arkneysagency.ch">contact@arkneysagency.ch</a></dd></div>
+</dl>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+<div style="max-width: 860px; margin: 0 auto; padding: 88px 24px 0; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: #7D5F33">Questions fréquentes</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em; max-width: 760px">Ce que l'on nous demande le plus souvent.</h2>
+</div>
+<div class="fq-list"><details class="fq"><summary><span>Où nos données clients sont-elles traitées ?</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></summary><p>En Suisse uniquement. L'agent tourne chez Infomaniak, hébergeur suisse, dont les conditions prévoient que les requêtes envoyées au modèle ne sont ni conservées ni utilisées pour entraîner des modèles. Un accord de traitement des données est signé avant le démarrage.</p></details><details class="fq"><summary><span>Faut-il changer nos outils ou notre système ?</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></summary><p>Non. Nous partons de vos fichiers et de vos outils tels qu'ils existent. Le résultat vous est rendu dans le format que vous utilisez déjà.</p></details><details class="fq"><summary><span>Qui prend les décisions sur un dossier ?</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></summary><p>Vos équipes, toujours. L'agent prépare, classe et signale ; il ne prend aucune décision sur un client. Chaque dossier est validé par une personne de chez vous.</p></details><details class="fq"><summary><span>Combien de temps avant un premier résultat ?</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></summary><p>Un premier lot structuré est livré en quatre semaines. Le calendrier complet est fixé avec vous à l'issue de l'audit.</p></details><details class="fq"><summary><span>Comment mesure-t-on le résultat ?</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></summary><p>Par un état chiffré de votre base avant et après le projet, puis par un reporting trimestriel.</p></details><details class="fq"><summary><span>Combien cela coûte-t-il ?</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F1B2D" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></summary><p>Le prix dépend du volume et de l'état de votre base. Il vous est communiqué par écrit après l'audit, avant tout engagement.</p></details></div>
+</div>
+</section>
+
+<!-- Appel final -->
+<section id="contact" style="max-width: 1200px; margin: 0 auto; padding: 104px 24px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(34px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.02em">Parlons de vos dossiers.</h2>
+<p style="margin: 0; color: #4A5568; font-size: 19px; max-width: 560px">Réponse sous 24 heures, avec une proposition d'entretien de cadrage de 30 minutes.</p>
+<a href="mailto:contact@arkneysagency.ch" style="text-decoration: none; background: #0F1B2D; color: #FFFFFF; padding: 16px 28px; border-radius: 8px; font-weight: 500">Demander une démonstration</a>
+</section>
+
+<!-- Pied de page -->
+<footer style="border-top: 1px solid #E3E6EB">
+<div style="max-width: 1200px; margin: 0 auto; padding: 36px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; font-size: 14px; color: #4A5568">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px; color: #0F1B2D">Arkneys</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px">
+<a href="#services" style="text-decoration: none; padding: 12px 0">Services</a>
+<a href="#securite" style="text-decoration: none; padding: 12px 0">Sécurité</a>
+<a href="mentions-legales.html" style="text-decoration: none; padding: 12px 0">Mentions légales</a>
+<a href="confidentialite.html" style="text-decoration: none; padding: 12px 0">Confidentialité</a>
+<a href="mailto:contact@arkneysagency.ch" style="text-decoration: none; padding: 12px 0">contact@arkneysagency.ch</a>
+</div>
+<span>© 2026 Arkneys Agency · Conçu à Zurich</span>
+</div>
 </footer>
 
-<!-- COOKIES BANNER -->
-<div id="cookies-banner" class="ark-cookies hidden">
-  <div class="ark-cookies-text" data-i18n="cookies.text">Ce site utilise uniquement un cookie essentiel pour mémoriser votre préférence de langue. Aucun tracker tiers.</div>
-  <button onclick="acceptCookies()" class="ark-cookies-btn" data-i18n="cookies.btn">Compris</button>
 </div>
-
-<!-- LEGAL MODAL -->
-<div id="modal-legal" class="ark-modal" onclick="if(event.target===this)closeModal('legal')">
-  <div class="ark-modal-box">
-    <button class="ark-modal-close" onclick="closeModal('legal')">✕</button>
-    <h2 data-i18n="legal.title">Mentions légales</h2>
-    <h3 data-i18n="legal.editor">Éditeur du site</h3>
-    <p data-i18n="legal.editor_text">Arkneys Agency — Raison individuelle. Fondateur : ibrahim Ghommiss. Siège : Zurich, Suisse. Constituée le 9 janvier 2025. Activité commerciale : Romandie. IDE : en cours d'inscription au registre du commerce.</p>
-    <h3 data-i18n="legal.contact">Contact</h3>
-    <p data-i18n="legal.contact_text">contact@arkneysagency.ch · arkneysagency.ch</p>
-    <h3 data-i18n="legal.hosting">Hébergement</h3>
-    <p data-i18n="legal.hosting_text">Site marketing hébergé chez Hostinger International Ltd. Les données traitées dans les agents IA déployés chez les clients sont hébergées en Suisse (Infomaniak).</p>
-    <h3 data-i18n="legal.ip">Propriété intellectuelle</h3>
-    <p data-i18n="legal.ip_text">L'ensemble du contenu du site (textes, images, code) est la propriété d'Arkneys Agency. Toute reproduction sans accord écrit est interdite.</p>
-  </div>
-</div>
-
-<!-- PRIVACY MODAL -->
-<div id="modal-privacy" class="ark-modal" onclick="if(event.target===this)closeModal('privacy')">
-  <div class="ark-modal-box">
-    <button class="ark-modal-close" onclick="closeModal('privacy')">✕</button>
-    <h2 data-i18n="privacy.title">Politique de confidentialité</h2>
-    <p data-i18n="privacy.intro">Arkneys Agency respecte la nLPD révisée du 1er septembre 2023 et le RGPD (UE 2016/679).</p>
-    <h3 data-i18n="privacy.collected">Données collectées sur ce site</h3>
-    <p data-i18n="privacy.collected_text">Aucune donnée personnelle n'est collectée automatiquement. Seul un cookie technique mémorise votre préférence de langue (FR/EN/DE). Aucun tracker tiers, aucun analytics, aucune publicité.</p>
-    <h3 data-i18n="privacy.email">Si vous nous contactez</h3>
-    <p data-i18n="privacy.email_text">Votre adresse email et le contenu de votre message sont reçus uniquement par contact@arkneysagency.ch et conservés au plus 24 mois.</p>
-    <h3 data-i18n="privacy.rights">Vos droits</h3>
-    <p data-i18n="privacy.rights_text">Vous disposez d'un droit d'accès, de rectification, de suppression et d'opposition. Écrivez à contact@arkneysagency.ch. Réponse sous 30 jours.</p>
-  </div>
-</div>
-
 <script>
-const I18N = {
-  "brand":{fr:"Arkneys",en:"Arkneys",de:"Arkneys"},
-  "nav.home":{fr:"Accueil",en:"Home",de:"Start"},
-  "nav.agents":{fr:"Offre",en:"AI Agents",de:"KI-Agenten"},
-  "nav.sectors":{fr:"Secteurs",en:"Sectors",de:"Branchen"},
-  "nav.about":{fr:"À propos",en:"About",de:"Über uns"},
-  "nav.contact":{fr:"Contact",en:"Contact",de:"Kontakt"},
-  "nav.cta":{fr:"Réserver un Audit",en:"Book an Audit",de:"Audit buchen"},
-  "mega.agents_title":{fr:"Les 7 familles d'agents IA",en:"The 7 AI agent families",de:"Die 7 KI-Agent-Familien"},
-  "mega.more_title":{fr:"Pour aller plus loin",en:"Learn more",de:"Mehr erfahren"},
-  "mega.overview":{fr:"Vue d'ensemble",en:"Overview",de:"Übersicht"},
-  "mega.overview_desc":{fr:"Les 7 familles + méthode",en:"The 7 families + method",de:"Die 7 Familien + Methode"},
-  "mega.method":{fr:"Notre méthode",en:"Our method",de:"Unsere Methode"},
-  "mega.method_desc":{fr:"Audit → Cadrage → Déploiement → Suivi",en:"Audit → Scoping → Deployment → Follow-up",de:"Audit → Scoping → Einsatz → Nachverfolgung"},
-  "mega.book":{fr:"Réserver un Audit",en:"Book an Audit",de:"Audit buchen"},
-  "mega.book_desc":{fr:"En visio ou sur place, livrable clair",en:"3 days on-site, paper deliverable",de:"3 Tage vor Ort, Papier-Deliverable"},
-  "agent.conversation.label":{fr:"Conversation",en:"Conversation",de:"Konversation"},
-  "agent.conversation.sub":{fr:"Avis · Conciergerie · Support",en:"Reviews · Concierge · Support",de:"Bewertungen · Concierge · Support"},
-  "agent.documents.label":{fr:"Documents",en:"Documents",de:"Dokumente"},
-  "agent.documents.sub":{fr:"Factures · Contrats · KYC",en:"Invoices · Contracts · KYC",de:"Rechnungen · Verträge · KYC"},
-  "agent.veille.label":{fr:"Veille",en:"Monitoring",de:"Beobachtung"},
-  "agent.veille.sub":{fr:"Produits · Concurrence · Sourcing",en:"Products · Competition · Sourcing",de:"Produkte · Konkurrenz · Beschaffung"},
-  "agent.commerciaux.label":{fr:"Commerciaux",en:"Sales",de:"Vertrieb"},
-  "agent.commerciaux.sub":{fr:"Leads · Relances · Pipeline",en:"Leads · Follow-ups · Pipeline",de:"Leads · Follow-ups · Pipeline"},
-  "agent.analytiques.label":{fr:"Analytiques",en:"Analytics",de:"Analytik"},
-  "agent.analytiques.sub":{fr:"Reporting · KPI · Tableaux de bord",en:"Reporting · KPI · Dashboards",de:"Reporting · KPI · Dashboards"},
-  "agent.traduction.label":{fr:"Traduction",en:"Translation",de:"Übersetzung"},
-  "agent.traduction.sub":{fr:"Contenu · Documents · Web",en:"Content · Documents · Web",de:"Inhalte · Dokumente · Web"},
-  "agent.surmesure.label":{fr:"Sur mesure",en:"Custom",de:"Maßgeschneidert"},
-  "agent.surmesure.sub":{fr:"Cas atypiques · Intégrations",en:"Atypical cases · Integrations",de:"Sonderfälle · Integrationen"},
-  "sector.hotellerie.label":{fr:"Hôtellerie 4-5★",en:"Hospitality 4-5★",de:"Hotellerie 4-5★"},
-  "sector.hotellerie.sub":{fr:"Tri avis multilingues, conciergerie",en:"Multilingual reviews, concierge",de:"Mehrsprachige Bewertungen, Concierge"},
-  "sector.fiduciaires.label":{fr:"Fiduciaires 15-50p",en:"Trust firms 15-50p",de:"Treuhandfirmen 15-50p"},
-  "sector.fiduciaires.sub":{fr:"Saisie factures Bexio / Abacus",en:"Invoice entry Bexio / Abacus",de:"Rechnungserfassung Bexio / Abacus"},
-  "sector.autres.label":{fr:"Autres secteurs",en:"Other sectors",de:"Andere Branchen"},
-  "sector.autres.sub":{fr:"Juridique, santé, immobilier, retail",en:"Legal, health, real estate, retail",de:"Recht, Gesundheit, Immobilien, Einzelhandel"},
-  "home.hero.h1_part1":{fr:"Votre base client.",en:"Sovereign AI agents",de:"Souveräne KI-Agenten"},
-  "home.hero.h1_part2":{fr:"Structurée, fiabilisée,",en:"for premium",de:"für Premium-"},
-  "home.hero.h1_part3":{fr:"exploitable",en:"Swiss-French SMEs",de:"Westschweizer KMU"},
-  "home.hero.lead":{fr:"Des années de données clients dispersées, en doublon ou incomplètes. Nous les consolidons, les classons selon vos critères et identifions les informations manquantes. Vos équipes valident chaque étape. Tout reste dans votre infrastructure ; un accord de traitement des données (DPA) est signé avant tout démarrage.",en:"We deploy AI agents calibrated to your business in four weeks. Swiss hosting, documented Swiss FADP compliance, measurable methodology. No vendor lock-in, quarterly exit possible.",de:"Wir setzen in vier Wochen KI-Agenten ein, die auf Ihr Geschäft kalibriert sind. Schweizer Hosting, dokumentierte DSG-Konformität, messbare Methodik. Keine Anbieterbindung, vierteljährlicher Ausstieg möglich."},
-  "home.hero.answer":{fr:"Arkneys Agency est un studio IA suisse qui structure et classe la base client des banques privées, des gérants de fortune indépendants et des family offices. Arkneys ne prend aucune décision d'investissement ni de conformité : l'agent prépare, vos équipes décident.",en:"Arkneys Agency is a Swiss AI studio specialised in 4-5★ hospitality and Swiss-French trust firms. Your data stays 100% in Switzerland (Infomaniak), a DPA is signed before any start (FADP + GDPR), and you can exit every quarter, with no vendor lock-in.",de:"Arkneys Agency ist ein Schweizer KI-Studio mit Spezialisierung auf 4-5★-Hotellerie und Westschweizer Treuhandfirmen. Ihre Daten bleiben zu 100% in der Schweiz (Infomaniak), ein DPA wird vor jedem Start unterzeichnet (DSG + DSGVO), und Sie können vierteljährlich aussteigen, ohne Anbieterbindung."},
-  "home.hero.cta1":{fr:"Réserver un audit",en:"Book an audit",de:"Audit buchen"},
-  "home.hero.cta2":{fr:"Voir l'offre",en:"See the 7 agents",de:"Die 7 Agenten sehen"},
-  "home.agents.h2_part1":{fr:"Une offre.",en:"Seven families of agents.",de:"Sieben Agentenfamilien."},
-  "home.agents.h2_part2":{fr:"Quatre étapes.",en:"One unique method.",de:"Eine einzigartige Methode."},
-  "home.agents.lead":{fr:"Quel que soit votre métier, chaque agent partage les mêmes principes : calibration sur votre activité, hébergement Suisse, validation humaine systématique au démarrage.",en:"Whatever your business, each agent shares the same principles: calibration to your activity, Swiss hosting, systematic human validation at start.",de:"Unabhängig von Ihrem Geschäft teilen alle Agenten dieselben Prinzipien: Kalibrierung auf Ihre Aktivität, Schweizer Hosting, systematische menschliche Validierung beim Start."},
-  "home.sectors.h2_part1":{fr:"Calibré pour",en:"Calibrated for",de:"Kalibriert für"},
-  "home.sectors.h2_part2":{fr:"votre secteur.",en:"your sector.",de:"Ihre Branche."},
-  "home.sectors.lead":{fr:"Nous nous concentrons sur trois secteurs où nos méthodes ont déjà fait leurs preuves. Mais nous accompagnons toute PME premium romande qui ne se permet pas l'à-peu-près.",en:"We focus on two sectors where our methods have proven themselves. But we support any premium SME that does not allow approximation.",de:"Wir konzentrieren uns auf zwei Branchen, in denen sich unsere Methoden bewährt haben. Aber wir unterstützen jedes Premium-KMU, das keine Annäherung zulässt."},
-  "home.engagements.h2_part1":{fr:"Quatre engagements",en:"Four commitments",de:"Vier Verpflichtungen"},
-  "home.engagements.h2_part2":{fr:"qui vous protègent.",en:"that protect you.",de:"die Sie schützen."},
-  "engagement.sovereignty":{fr:"Souveraineté",en:"Sovereignty",de:"Souveränität"},
-  "engagement.sovereignty_desc":{fr:"Installation dans votre propre infrastructure. Vos données ne quittent pas vos serveurs.",en:"Exclusive Infomaniak Swiss hosting. Your data does not leave the territory.",de:"Exklusives Infomaniak-Hosting in der Schweiz. Ihre Daten verlassen das Land nicht."},
-  "engagement.compliance":{fr:"Conformité",en:"Compliance",de:"Konformität"},
-  "engagement.compliance_desc":{fr:"DPA signé avant tout démarrage. nLPD + RGPD. Auditable par le PFPDT.",en:"DPA signed before any start. FADP + GDPR. Auditable by the FDPIC.",de:"DPA vor jedem Start unterzeichnet. DSG + DSGVO. Vom EDÖB überprüfbar."},
-  "engagement.discretion":{fr:"Discrétion",en:"Discretion",de:"Diskretion"},
-  "engagement.discretion_desc":{fr:"Confidentialité bancaire. Aucun client cité sans accord écrit.",en:"Banking confidentiality. No client mentioned without written agreement.",de:"Bankvertraulichkeit. Kein Kunde wird ohne schriftliche Vereinbarung erwähnt."},
-  "engagement.measurable":{fr:"Mesurable",en:"Measurable",de:"Messbar"},
-  "engagement.measurable_desc":{fr:"Un état chiffré de votre base client avant et après le projet : doublons, fiches incomplètes, fiches classées. Reporting trimestriel.",en:"ROI measured from the 2nd month. Quantified quarterly report.",de:"ROI ab dem 2. Monat gemessen. Quantifizierter Quartalsbericht."},
-  "home.cta.tag":{fr:"Démarrer",en:"Start",de:"Starten"},
-  "home.cta.h2":{fr:"Démarrer une conversation.",en:"Start a conversation.",de:"Ein Gespräch beginnen."},
-  "home.cta.lead":{fr:"Décrivez-nous l'état actuel de votre base client et vos objectifs. Nous vous répondons sous 24 heures avec une proposition d'entretien de cadrage de 30 minutes.",en:"Describe your activity and the problem you want to solve. Response within 24 hours with a 30-minute scoping meeting proposal.",de:"Beschreiben Sie Ihre Aktivität und das Problem, das Sie lösen möchten. Antwort innerhalb von 24 Stunden mit einem 30-minütigen Scoping-Meeting-Vorschlag."},
-  "home.cta.book":{fr:"Réserver un échange",en:"Book a call",de:"Gespräch buchen"},
-  "agents.hero.tag":{fr:"Vue d'ensemble",en:"Overview",de:"Übersicht"},
-  "agents.hero.h1_part1":{fr:"Sept familles d'agents.",en:"Seven families of agents.",de:"Sieben Agentenfamilien."},
-  "agents.hero.h1_part2":{fr:"Une méthode commune.",en:"A common method.",de:"Eine gemeinsame Methode."},
-  "agents.hero.lead":{fr:"Chaque agent partage les mêmes principes : calibration sur votre activité, hébergement Suisse exclusif, validation humaine systématique au démarrage, sortie possible chaque trimestre. Cliquez sur une famille pour voir la page dédiée.",en:"Each agent shares the same principles: calibration to your activity, exclusive Swiss hosting, systematic human validation at start, quarterly exit option. Click on a family to see the dedicated page.",de:"Jeder Agent teilt dieselben Prinzipien: Kalibrierung auf Ihre Aktivität, exklusives Schweizer Hosting, systematische menschliche Validierung beim Start, vierteljährliche Austrittsoption. Klicken Sie auf eine Familie, um die spezielle Seite zu sehen."},
-  "agents.method.tag":{fr:"Méthode",en:"Method",de:"Methode"},
-  "agents.method.h2_part1":{fr:"Quatre étapes,",en:"Four steps,",de:"Vier Schritte,"},
-  "agents.method.h2_part2":{fr:"aucun raccourci.",en:"no shortcuts.",de:"keine Abkürzungen."},
-  "agents.method.audit":{fr:"Audit",en:"Audit",de:"Audit"},
-  "agents.method.scoping":{fr:"Cadrage",en:"Scoping",de:"Scoping"},
-  "agents.method.deploy":{fr:"Déploiement",en:"Deployment",de:"Einsatz"},
-  "agents.method.followup":{fr:"Suivi",en:"Follow-up",de:"Nachverfolgung"},
-  "agents.cta.h2":{fr:"Lequel correspond à votre besoin ?",en:"Which fits your need?",de:"Welcher entspricht Ihrem Bedarf?"},
-  "footer.about":{fr:"Studio IA suisse pour la gestion de fortune — banques privées, gérants indépendants, family offices. Constituée le 9 janvier 2025 · Siège Zurich.",en:"Swiss AI studio for premium French-speaking SMEs — hospitality, trust firms, services. Founded January 9, 2025 · Zurich HQ.",de:"Schweizer KI-Studio für Premium-KMU in der Romandie — Hotellerie, Treuhand, Dienstleistungen. Gegründet am 9. Januar 2025 · Hauptsitz Zürich."},
-  "footer.solution":{fr:"Offre",en:"Solution",de:"Lösung"},
-  "footer.sectors":{fr:"Secteurs",en:"Sectors",de:"Branchen"},
-  "footer.company":{fr:"Entreprise",en:"Company",de:"Unternehmen"},
-  "footer.legal":{fr:"Légal",en:"Legal",de:"Rechtliches"},
-  "footer.mentions":{fr:"Mentions légales",en:"Legal notice",de:"Impressum"},
-  "footer.privacy":{fr:"Confidentialité",en:"Privacy",de:"Datenschutz"},
-  "footer.copyright":{fr:"© 2026 Arkneys Agency · Tous droits réservés",en:"© 2026 Arkneys Agency · All rights reserved",de:"© 2026 Arkneys Agency · Alle Rechte vorbehalten"},
-  "cookies.text":{fr:"Ce site utilise uniquement un cookie essentiel pour mémoriser votre préférence de langue. Aucun tracker tiers.",en:"This site uses only one essential cookie to remember your language preference. No third-party trackers.",de:"Diese Website verwendet nur ein essentielles Cookie zur Speicherung Ihrer Sprachpräferenz. Keine Tracker von Drittanbietern."},
-  "cookies.btn":{fr:"Compris",en:"Got it",de:"Verstanden"},
-  "legal.title":{fr:"Mentions légales",en:"Legal notice",de:"Impressum"},
-  "legal.editor":{fr:"Éditeur du site",en:"Site editor",de:"Site-Editor"},
-  "legal.editor_text":{fr:"Arkneys Agency — Raison individuelle. Fondateur : ibrahim Ghommiss. Siège : Zurich, Suisse. Constituée le 9 janvier 2025. Activité commerciale : Romandie.",en:"Arkneys Agency — Sole proprietorship. Founder: ibrahim Ghommiss. HQ: Zurich, Switzerland. Founded January 9, 2025.",de:"Arkneys Agency — Einzelunternehmen. Gründer: ibrahim Ghommiss. Hauptsitz: Zürich, Schweiz."},
-  "legal.contact":{fr:"Contact",en:"Contact",de:"Kontakt"},
-  "legal.contact_text":{fr:"contact@arkneysagency.ch · arkneysagency.ch",en:"contact@arkneysagency.ch · arkneysagency.ch",de:"contact@arkneysagency.ch · arkneysagency.ch"},
-  "legal.hosting":{fr:"Hébergement",en:"Hosting",de:"Hosting"},
-  "legal.hosting_text":{fr:"Site marketing hébergé chez Vercel. Les données traitées dans les agents IA déployés chez les clients sont hébergées en Suisse (Infomaniak).",en:"Marketing site hosted at Vercel. Client AI agent data hosted in Switzerland (Infomaniak).",de:"Marketing-Site bei Vercel gehostet. Kunden-KI-Agent-Daten in der Schweiz (Infomaniak) gehostet."},
-  "legal.ip":{fr:"Propriété intellectuelle",en:"Intellectual property",de:"Geistiges Eigentum"},
-  "legal.ip_text":{fr:"L'ensemble du contenu du site est la propriété d'Arkneys Agency. Toute reproduction sans accord écrit est interdite.",en:"All site content is the property of Arkneys Agency. Any reproduction without written agreement is prohibited.",de:"Alle Site-Inhalte sind Eigentum von Arkneys Agency."},
-  "privacy.title":{fr:"Politique de confidentialité",en:"Privacy policy",de:"Datenschutzrichtlinie"},
-  "privacy.intro":{fr:"Arkneys Agency respecte la nLPD révisée du 1er septembre 2023 et le RGPD (UE 2016/679).",en:"Arkneys Agency complies with the revised Swiss FADP of September 1, 2023 and the EU GDPR (2016/679).",de:"Arkneys Agency hält sich an das revidierte DSG vom 1. September 2023 und die EU-DSGVO (2016/679)."},
-  "privacy.collected":{fr:"Données collectées sur ce site",en:"Data collected on this site",de:"Auf dieser Site erfasste Daten"},
-  "privacy.collected_text":{fr:"Aucune donnée personnelle n'est collectée automatiquement. Seul un cookie technique mémorise votre préférence de langue. Aucun tracker tiers.",en:"No personal data is collected automatically. Only one technical cookie stores your language preference. No third-party trackers.",de:"Es werden keine personenbezogenen Daten automatisch erfasst."},
-  "privacy.email":{fr:"Si vous nous contactez",en:"If you contact us",de:"Wenn Sie uns kontaktieren"},
-  "privacy.email_text":{fr:"Votre email et le contenu de votre message sont reçus uniquement par contact@arkneysagency.ch et conservés au plus 24 mois.",en:"Your email and message content are received only by contact@arkneysagency.ch and kept for a maximum of 24 months.",de:"Ihre E-Mail wird nur von contact@arkneysagency.ch empfangen und maximal 24 Monate aufbewahrt."},
-  "privacy.rights":{fr:"Vos droits",en:"Your rights",de:"Ihre Rechte"},
-  "privacy.rights_text":{fr:"Vous disposez d'un droit d'accès, de rectification, de suppression et d'opposition. Écrivez à contact@arkneysagency.ch.",en:"You have the right to access, correct, delete and oppose. Write to contact@arkneysagency.ch.",de:"Sie haben das Recht auf Zugriff, Korrektur, Löschung und Widerspruch."},
-  "common.see_detail":{fr:"Voir le détail →",en:"See details →",de:"Details ansehen →"},
-  "common.dedicated_page":{fr:"Page dédiée →",en:"Dedicated page →",de:"Spezielle Seite →"},
-  "common.start_agent":{fr:"Démarrer avec cet agent",en:"Start with this agent",de:"Mit diesem Agenten starten"},
-  "common.book_audit":{fr:"Réserver un Audit",en:"Book an Audit",de:"Audit buchen"},
-  "common.discuss_first":{fr:"Discuter d'abord",en:"Talk first",de:"Erst sprechen"},
-  "common.other_agents":{fr:"Voir les autres agents",en:"See other agents",de:"Andere Agenten ansehen"},
-  "common.previous":{fr:"Précédent",en:"Previous",de:"Zurück"},
-  "common.next":{fr:"Suivant",en:"Next",de:"Weiter"},
-  "common.discuss":{fr:"Discuter d'abord",en:"Talk first",de:"Erst sprechen"},
-  "common.start_with_agent":{fr:"Démarrer avec cet agent",en:"Start with this agent",de:"Mit diesem Agenten starten"},
-  "common.all_agents":{fr:"Tous les agents",en:"All agents",de:"Alle Agenten"},
-  "sectors.hero.h1_part1":{fr:"Trois secteurs cœur.",en:"Two core sectors.",de:"Zwei Kernbranchen."},
-  "sectors.hero.h1_part2":{fr:"Ouverts à d'autres.",en:"Open to others.",de:"Offen für andere."},
-  "sectors.hero.lead":{fr:"Nous nous concentrons sur l'hôtellerie 4-5★ et les fiduciaires de 15 à 50 personnes — là où nos méthodes ont fait leurs preuves. Mais nous accompagnons toute PME premium romande dont le sujet rentre dans nos compétences.",en:"We focus on 4-5★ hospitality and 15-50 person trust firms — where our methods have proven themselves. But we support any premium French-speaking SME whose topic fits our skills.",de:"Wir konzentrieren uns auf 4-5★ Hotellerie und Treuhandfirmen mit 15-50 Personen — wo sich unsere Methoden bewährt haben."},
-  "sectors.hotellerie.wave":{fr:"Cible Wave 1 · 54 prospects",en:"Wave 1 target · 54 prospects",de:"Wave 1 Ziel · 54 Prospects"},
-  "sectors.hotellerie.lead":{fr:"Vos équipes de réception passent 1 à 2 heures par jour à trier et répondre aux avis Booking, Google et TripAdvisor — souvent en 3 langues. Temps qui pourrait aller à l'accueil, au surclassement intelligent, au service.",en:"Your reception teams spend 1 to 2 hours daily sorting and responding to Booking, Google and TripAdvisor reviews — often in 3 languages. Time that could go to welcoming, smart upgrades, service.",de:"Ihr Empfangsteam verbringt täglich 1 bis 2 Stunden mit der Bearbeitung von Booking-, Google- und TripAdvisor-Bewertungen — oft in 3 Sprachen. Zeit, die für den Empfang oder Service besser genutzt würde."},
-  "sectors.hotellerie.h2":{fr:"Hôtellerie 4-5★",en:"4-5★ Hospitality",de:"4-5★ Hotellerie"},
-  "sectors.fiduciaires.wave":{fr:"Cible Wave 1 · 35 prospects",en:"Wave 1 target · 35 prospects",de:"Wave 1 Ziel · 35 Prospects"},
-  "sectors.fiduciaires.h2":{fr:"Fiduciaires 15 à 50 personnes",en:"Trust firms 15 to 50 people",de:"Treuhandfirmen 15 bis 50 Personen"},
-  "sectors.autres.h2":{fr:"Autres secteurs.",en:"Other sectors.",de:"Andere Branchen."},
-  "sectors.autres.h2b":{fr:"Sur étude.",en:"On request.",de:"Auf Anfrage."},
-  "about.hero.h1_part1":{fr:"Seize mois",en:"Sixteen months",de:"Sechzehn Monate"},
-  "about.hero.h1_part2":{fr:"de préparation",en:"of preparation",de:"der Vorbereitung"},
-  "about.hero.h1_part3":{fr:"en silence.",en:"in silence.",de:"in Stille."},
-  "about.hero.lead":{fr:"Arkneys Agency a été constituée le 9 janvier 2025 et lancée publiquement seize mois plus tard, en mai 2026. Cette discrétion volontaire n'est pas un caprice : elle est le reflet de la méthode qu'on impose aux mandats que l'on accepte.",en:"Arkneys Agency was founded on January 9, 2025 and publicly launched sixteen months later, in May 2026. This deliberate discretion is not a whim: it reflects the method we impose on the mandates we accept.",de:"Arkneys Agency wurde am 9. Januar 2025 gegründet und sechzehn Monate später, im Mai 2026, öffentlich gestartet."},
-  "about.parcours.tag":{fr:"Parcours",en:"Career path",de:"Werdegang"},
-  "about.parcours.h2":{fr:"ibrahim,",en:"ibrahim,",de:"ibrahim,"},
-  "about.parcours.h2b":{fr:"fondateur.",en:"founder.",de:"Gründer."},
-  "about.engagements.h2":{fr:"Quatre engagements",en:"Four commitments",de:"Vier Verpflichtungen"},
-  "about.engagements.h2b":{fr:"opposables.",en:"binding.",de:"verbindlich."},
-  "contact.hero.h1_part1":{fr:"Démarrer",en:"Start",de:"Beginnen"},
-  "contact.hero.h1_part2":{fr:"une",en:"a",de:"ein"},
-  "contact.hero.h1_part3":{fr:"conversation",en:"conversation",de:"Gespräch"},
-  "contact.hero.lead":{fr:"Décrivez-nous votre activité et la difficulté que vous cherchez à résoudre. Réponse sous 24 heures avec une proposition de RDV de cadrage de 30 minutes.",en:"Describe your activity and the problem you want to solve. Response within 24 hours with a 30-minute scoping meeting proposal.",de:"Beschreiben Sie Ihre Aktivität und das Problem, das Sie lösen möchten."},
-  "contact.voie1.tag":{fr:"Voie 1",en:"Option 1",de:"Option 1"},
-  "contact.voie1.title":{fr:"Par email",en:"By email",de:"Per E-Mail"},
-  "contact.voie1.desc":{fr:"Envoyez-nous quelques lignes sur votre contexte et la difficulté que vous cherchez à résoudre. Réponse sous 24 heures.",en:"Send us a few lines about your context and the problem you want to solve. Response within 24 hours.",de:"Senden Sie uns einige Zeilen über Ihren Kontext."},
-  "contact.voie1.note":{fr:"Email reçu directement par ibrahim. Conservé au maximum 24 mois.",en:"Email received directly by ibrahim. Kept for max 24 months.",de:"E-Mail direkt von ibrahim empfangen. Max. 24 Monate aufbewahrt."},
-  "contact.voie2.tag":{fr:"Voie 2",en:"Option 2",de:"Option 2"},
-  "contact.voie2.title":{fr:"Sur WhatsApp",en:"On WhatsApp",de:"Auf WhatsApp"},
-  "contact.voie2.desc":{fr:"Pour un échange direct et immédiat. Réponse personnelle d'ibrahim sous quelques heures.",en:"For a direct and immediate exchange. Personal response from ibrahim within a few hours.",de:"Für einen direkten Austausch. Persönliche Antwort von ibrahim innerhalb weniger Stunden."},
-  "contact.voie2.btn":{fr:"Ouvrir WhatsApp",en:"Open WhatsApp",de:"WhatsApp öffnen"},
-  "contact.voie2.note":{fr:"Message déjà rédigé. Vous le relisez, vous envoyez.",en:"Pre-written message. You review it, you send.",de:"Vorgefertigte Nachricht. Sie überprüfen, Sie senden."},
-  "contact.deroulement.h2":{fr:"Voici ce qui vous attend.",en:"Here is what to expect.",de:"Das erwartet Sie."},
-  "contact.step1.title":{fr:"Réponse sous 24h",en:"Response within 24h",de:"Antwort innerhalb von 24h"},
-  "contact.step2.title":{fr:"Visio de cadrage",en:"Scoping video call",de:"Scoping-Videogespräch"},
-  "contact.step3.title":{fr:"Proposition d'Audit",en:"Audit proposal",de:"Audit-Vorschlag"},
-  "contact.location.title":{fr:"Localisation",en:"Location",de:"Standort"},
-  "contact.availability.title":{fr:"Disponibilité",en:"Availability",de:"Verfügbarkeit"},
-  "contact.faq.h2":{fr:"Questions fréquentes.",en:"Frequently asked questions.",de:"Häufige Fragen."},
-  "faq.audit.q":{fr:"Combien coûte un Audit Express ?",en:"How much is an Express Audit?",de:"Was kostet ein Express-Audit?"},
-  "faq.roi.q":{fr:"Combien de temps avant le ROI ?",en:"How long until ROI?",de:"Wie lange bis zum ROI?"},
-  "faq.data.q":{fr:"Où sont hébergées mes données ?",en:"Where is my data hosted?",de:"Wo werden meine Daten gehostet?"},
-  "faq.exit.q":{fr:"Que se passe-t-il si je veux arrêter ?",en:"What if I want to stop?",de:"Was, wenn ich aufhören möchte?"},
-  "agent.method.h2":{fr:"Méthode Arkneys",en:"Arkneys Method",de:"Arkneys-Methode"},
-  "agent.method.h2b":{fr:"pour cet agent.",en:"for this agent.",de:"für diesen Agenten."},
-  "agent.usecases.h2":{fr:"Huit cas d'usage",en:"Eight use cases",de:"Acht Anwendungsfälle"},
-  "agent.usecases.h2b":{fr:"concrets.",en:"concrete.",de:"konkrete."},
-  "agent.avant.label":{fr:"Sans agent",en:"Without agent",de:"Ohne Agent"},
-  "agent.avec.label":{fr:"Avec l'agent Arkneys",en:"With Arkneys agent",de:"Mit Arkneys-Agent"},
-  "agent.exemple.label":{fr:"Exemple terrain",en:"Field example",de:"Praxisbeispiel"},
-  "agent.cta.h2":{fr:"Et pour vous,",en:"And for you,",de:"Und für Sie,"},
-  "agent.cta.h2b":{fr:"concrètement ?",en:"concretely?",de:"konkret?"},
-  "agent.cta.lead":{fr:"L'Audit Express vous remet en main propre un livrable papier de 8 à 12 pages avec les cas d'usage spécifiques à votre activité, chiffrés.",en:"The Express Audit hands you a printed 8-12 page deliverable with quantified use cases specific to your activity.",de:"Das Express-Audit übergibt Ihnen ein gedrucktes Deliverable."},
-  "agent.tariff.title":{fr:"Tarification",en:"Pricing",de:"Preise"},
-  "common.on_quote":{fr:"Sur devis",en:"Quote on request",de:"Auf Anfrage"},
-  "sectors.hotellerie.card1.title":{fr:"Tri d'avis multilingues",en:"Multilingual review sorting",de:"Mehrsprachige Bewertungssortierung"},
-  "sectors.hotellerie.card1.desc":{fr:"Booking, Google, TripAdvisor. Quatre langues. Réponses calibrées sur votre Brand Bible, validées par votre équipe.",en:"Booking, Google, TripAdvisor. Four languages. Responses calibrated on your Brand Bible, validated by your team.",de:"Booking, Google, TripAdvisor. Vier Sprachen. Antworten kalibriert auf Ihre Brand Bible, von Ihrem Team validiert."},
-  "sectors.hotellerie.card2.title":{fr:"Conciergerie 24/7",en:"24/7 Concierge",de:"24/7-Concierge"},
-  "sectors.hotellerie.card2.desc":{fr:"Chat multilingue sur votre site. Escalade humaine intelligente pour les demandes complexes. Aucune donnée hors Suisse.",en:"Multilingual chat on your site. Smart human escalation for complex requests. No data outside Switzerland.",de:"Mehrsprachiger Chat auf Ihrer Website. Intelligente menschliche Eskalation für komplexe Anfragen. Keine Daten außerhalb der Schweiz."},
-  "sectors.hotellerie.card3.title":{fr:"FAQ collaborateurs",en:"Staff FAQ",de:"Mitarbeiter-FAQ"},
-  "sectors.hotellerie.card3.desc":{fr:"Procédures, RH, fournisseurs. Vos managers gagnent 30 % du temps consacré aux questions répétitives.",en:"Procedures, HR, suppliers. Your managers gain 30% of time spent on repetitive questions.",de:"Verfahren, HR, Lieferanten. Ihre Manager sparen 30 % der Zeit für wiederkehrende Fragen."},
-  "sectors.hotellerie.obs.label":{fr:"Une observation terrain :",en:"A field observation:",de:"Eine Praxisbeobachtung:"},
-  "sectors.hotellerie.obs.text":{fr:"sur les hôtels romands que j'ai approchés, le tri des avis multilingues consomme l'équivalent d'un demi-poste à temps plein. C'est du travail qui n'apporte rien à l'expérience client mais qui ne peut pas être ignoré.",en:"on the French-speaking Swiss hotels I have approached, sorting multilingual reviews consumes the equivalent of a half-time position. Work that adds nothing to the customer experience but cannot be ignored.",de:"Bei den von mir kontaktierten Hotels in der Romandie verbraucht das Sortieren mehrsprachiger Bewertungen das Äquivalent einer Halbtagsstelle. Arbeit, die nichts zum Kundenerlebnis beiträgt, aber nicht ignoriert werden kann."},
-  "sectors.hotellerie.cta":{fr:"Réserver un Audit Hôtellerie",en:"Book a Hospitality Audit",de:"Hotellerie-Audit buchen"},
-  "sectors.fiduciaires.lead":{fr:"800 à 1'200 heures par mois consacrées à la saisie de factures fournisseurs. Pour un cabinet à 25 collaborateurs, cela représente 5 à 7 postes équivalents temps plein qui font du recopiage. Conforme nLPD documenté.",en:"800 to 1'200 hours per month on supplier invoice entry. For a 25-person firm, that's 5-7 full-time equivalents doing data entry. FADP-compliant documented.",de:"800 bis 1'200 Stunden pro Monat für Lieferantenrechnungserfassung. Für eine 25-Personen-Firma 5-7 Vollzeitstellen. DSG-konform."},
-  "sectors.fiduciaires.card1.title":{fr:"Factures fournisseurs",en:"Supplier invoices",de:"Lieferantenrechnungen"},
-  "sectors.fiduciaires.card1.desc":{fr:"Extraction TVA, IBAN, échéances. Export Bexio ou Abacus. Journal d'audit complet, conforme registre des traitements.",en:"VAT, IBAN, due date extraction. Export to Bexio or Abacus. Full audit log, compliant with processing register.",de:"Extraktion von MwSt., IBAN, Fälligkeiten. Export zu Bexio oder Abacus. Vollständiges Audit-Log."},
-  "sectors.fiduciaires.card2.title":{fr:"Contrats clients",en:"Client contracts",de:"Kundenverträge"},
-  "sectors.fiduciaires.card2.desc":{fr:"Lecture, classification, extraction des parties, dates, clauses. Indexation automatique pour recherche rapide.",en:"Reading, classification, extraction of parties, dates, clauses. Automatic indexing for fast search.",de:"Lesen, Klassifizierung, Extraktion von Parteien, Daten, Klauseln. Automatische Indizierung."},
-  "sectors.fiduciaires.card3.title":{fr:"KYC & dossiers",en:"KYC & files",de:"KYC & Akten"},
-  "sectors.fiduciaires.card3.desc":{fr:"Formulaires KYC, déclarations fiscales, dossiers d'assurance. Pas d'entraînement de modèle tiers sur vos données.",en:"KYC forms, tax declarations, insurance files. No third-party model training on your data.",de:"KYC-Formulare, Steuererklärungen, Versicherungsakten. Kein Drittmodelltraining auf Ihren Daten."},
-  "sectors.fiduciaires.obs.text":{fr:"les associés des fiduciaires romandes que je rencontre me décrivent souvent la même réalité — ils savent que 5 à 7 ETP de saisie pure peuvent être économisés, mais la conformité nLPD les retient. C'est précisément ce blocage que nous levons avec un DPA signé avant tout démarrage.",en:"the partners of French-speaking Swiss trust firms I meet often describe the same reality — they know 5 to 7 FTE of pure data entry could be saved, but FADP compliance holds them back. That's precisely the blocker we lift with a DPA signed before any start.",de:"Die Partner von Treuhandfirmen in der Romandie beschreiben mir oft dieselbe Realität — sie wissen, dass 5 bis 7 VZÄ reiner Dateneingabe eingespart werden könnten, aber die DSG-Konformität hält sie zurück."},
-  "sectors.fiduciaires.cta":{fr:"Réserver un Audit Fiduciaire",en:"Book a Trust Firm Audit",de:"Treuhand-Audit buchen"},
-  "sectors.autres.lead":{fr:"Nous étudions toute demande émanant d'une PME premium romande de 5 à 100 collaborateurs, dans un secteur où la qualité prime sur le volume.",en:"We study any request from a 5-100 person premium SME in a sector where quality matters more than volume.",de:"Wir prüfen jede Anfrage von Premium-KMU mit 5-100 Mitarbeitenden in qualitätsorientierten Branchen."},
-  "sectors.autres.card1.title":{fr:"Juridique",en:"Legal",de:"Recht"},
-  "sectors.autres.card1.desc":{fr:"Études d'avocats premium. Lecture contrats, indexation jurisprudence.",en:"Premium law firms. Contract reading, case law indexing.",de:"Premium-Anwaltskanzleien. Vertragsanalyse, Rechtsprechungsindex."},
-  "sectors.autres.card2.title":{fr:"Santé",en:"Health",de:"Gesundheit"},
-  "sectors.autres.card2.desc":{fr:"Cliniques privées, médecins indépendants. Gestion rendez-vous, secret médical respecté.",en:"Private clinics, independent doctors. Appointment management, medical secrecy respected.",de:"Privatkliniken, unabhängige Ärzte. Terminverwaltung, ärztliche Schweigepflicht."},
-  "sectors.autres.card3.title":{fr:"Immobilier",en:"Real estate",de:"Immobilien"},
-  "sectors.autres.card3.desc":{fr:"Régies, courtiers haut de gamme. Suivi mandats, rédaction baux.",en:"Property management, high-end brokers. Mandate tracking, lease drafting.",de:"Verwaltungen, gehobene Makler. Mandatverfolgung, Mietvertragserstellung."},
-  "sectors.autres.card4.title":{fr:"Retail premium",en:"Premium retail",de:"Premium-Einzelhandel"},
-  "sectors.autres.card4.desc":{fr:"Horlogerie, joaillerie, gastronomie. Veille produits, conciergerie multilingue.",en:"Watchmaking, jewelry, gastronomy. Product monitoring, multilingual concierge.",de:"Uhrmacherei, Schmuck, Gastronomie. Produktüberwachung, mehrsprachiger Concierge."},
-  "sectors.autres.cta":{fr:"Mon secteur n'est pas listé",en:"My sector is not listed",de:"Meine Branche ist nicht aufgeführt"},
-};
-
-function applyLang(lang){
-  document.documentElement.lang=lang;
-  document.querySelectorAll('[data-i18n]').forEach(el=>{
-    const key=el.dataset.i18n;
-    if(I18N[key]&&I18N[key][lang]){
-      if(el.children.length===0){el.textContent=I18N[key][lang]}
-      else if(el.tagName==='BUTTON'||el.tagName==='A'){el.textContent=I18N[key][lang]}
-    }
+(function(){
+var ok=window.matchMedia('(prefers-reduced-motion: no-preference)').matches;
+if(!ok||!('IntersectionObserver' in window))return;
+document.documentElement.classList.add('js');
+var items=[];
+document.querySelectorAll('section').forEach(function(sec){
+  if(sec.getAttribute('aria-label')==='Repères')return;
+  var c=(sec.children.length===1&&sec.firstElementChild.tagName==='DIV')?sec.firstElementChild:sec;
+  Array.prototype.forEach.call(c.children,function(b){
+    var wrap=b.tagName==='OL'||b.hasAttribute('data-stagger')||(b.children.length>=2&&getComputedStyle(b).flexWrap==='wrap'&&b.querySelector('article,h3'));
+    if(wrap){Array.prototype.forEach.call(b.children,function(k,i){k.classList.add('rv');k.style.transitionDelay=(b.hasAttribute('data-stagger')?0:i*120)+'ms';items.push(k);});}
+    else{b.classList.add('rv');items.push(b);}
   });
-  document.querySelectorAll('.ark-lang button').forEach(b=>b.classList.remove('active'));
-  const langBtn=document.getElementById('lang-'+lang);if(langBtn)langBtn.classList.add('active');
-}
-function setLang(lang){localStorage.setItem('ark_lang',lang);applyLang(lang)}
-function openModal(name){document.getElementById('modal-'+name).classList.add('show');document.body.style.overflow='hidden'}
-function closeModal(name){document.getElementById('modal-'+name).classList.remove('show');document.body.style.overflow=''}
-function acceptCookies(){localStorage.setItem('ark_cookies','1');document.getElementById('cookies-banner').classList.add('hidden')}
-
-// Mega menu
-let megaTimeout;
-document.querySelectorAll('[data-megamenu]').forEach(trigger=>{
-  const menu=document.getElementById('megamenu-'+trigger.dataset.megamenu);
-  if(!menu)return;
-  const open=()=>{clearTimeout(megaTimeout);document.querySelectorAll('.ark-megamenu').forEach(m=>m.classList.remove('open'));menu.classList.add('open')};
-  const close=()=>{megaTimeout=setTimeout(()=>menu.classList.remove('open'),200)};
-  trigger.addEventListener('mouseenter',open);
-  trigger.addEventListener('mouseleave',close);
-  menu.addEventListener('mouseenter',()=>clearTimeout(megaTimeout));
-  menu.addEventListener('mouseleave',close);
 });
-
-// Fade-up
-const fadeObs=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');fadeObs.unobserve(e.target)}});
-},{threshold:0.12});
-document.querySelectorAll('.fade-up').forEach(el=>fadeObs.observe(el));
-
-// Init
-const savedLang='fr';
-localStorage.setItem('ark_lang','fr');
-applyLang('fr');
-document.querySelectorAll('.ark-lang').forEach(e=>e.style.display='none');
-if(!localStorage.getItem('ark_cookies'))setTimeout(()=>document.getElementById('cookies-banner').classList.remove('hidden'),1000);
-
-document.addEventListener('keydown',e=>{
-  if(e.key==='Escape'){
-    document.querySelectorAll('.ark-modal.show').forEach(m=>m.classList.remove('show'));
-    document.body.style.overflow='';
-  }
-});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+items.forEach(function(el){io.observe(el);});
+var band=document.querySelector('section[aria-label="Repères"]');
+if(band){var inner=band.firstElementChild;var a=document.createElement('div');a.innerHTML=inner.innerHTML;var b=a.cloneNode(true);b.setAttribute('aria-hidden','true');var t=document.createElement('div');t.className='mq';t.appendChild(a);t.appendChild(b);inner.innerHTML='';inner.style.display='block';inner.style.overflow='hidden';inner.style.maxWidth='none';inner.style.padding='28px 0';inner.appendChild(t);}
+var cta=document.querySelector('#top a[href="#contact"]');if(cta)cta.classList.add('pulse');
+})();
+</script>
+<script>
+(function(){
+var ba=document.getElementById('ba');
+if(ba){var r=ba.querySelector('.ba-range');var set=function(v){ba.style.setProperty('--pos',v+'%');};
+r.addEventListener('input',function(){ba.dataset.touched='1';set(r.value);});
+var motion=window.matchMedia('(prefers-reduced-motion: no-preference)').matches;
+if(motion&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(!e.isIntersecting)return;o.disconnect();var t0=null;
+function f(t){if(ba.dataset.touched)return;if(!t0)t0=t;var k=Math.min((t-t0)/2600,1);var v=50+35*Math.sin(k*Math.PI*2)*(1-k*.15);if(k>=1)v=50;set(v);r.value=v;if(k<1)requestAnimationFrame(f);}
+requestAnimationFrame(f);});},{threshold:.5}).observe(ba);}}
+var vl=document.getElementById('vl');if(!vl)return;
+if(!window.matchMedia('(prefers-reduced-motion: no-preference)').matches||!('IntersectionObserver' in window))return;
+var steps=vl.querySelectorAll('.vl-step'),dur=[2000,2200,2200,2000,3400],p=0,t=null;
+function show(){vl.className='vl vl-live p'+p;for(var i=0;i<steps.length;i++)steps[i].classList.toggle('on',i===p);}
+function tick(){show();t=setTimeout(function(){p=(p+1)%5;tick();},dur[p]);}
+show();
+new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(!t)tick();}else{clearTimeout(t);t=null;}});},{threshold:.25}).observe(vl.querySelector('.vl-stage'));
+})();
 </script>
 </body>
 </html>
