@@ -208,6 +208,11 @@
       "source": "/contact",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/ia-banque-privee-suisse",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }
