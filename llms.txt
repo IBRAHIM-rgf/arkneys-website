@@ -16,7 +16,6 @@
 
 ## Analyses publiées
 - [Mise à jour périodique des dossiers clients](https://arkneysagency.ch/mise-a-jour-dossiers-clients) : ce qu'impose l'article 7 alinéa 1bis de la loi sur le blanchiment d'argent depuis le 1er janvier 2023 — toutes les relations d'affaires, rythme fondé sur les risques, directive interne, trace de chaque revue.
-- [IA et banque privée suisse](https://arkneysagency.ch/ia-banque-privee-suisse) : ce qu'imposent la circulaire FINMA 2018/3 « Outsourcing – banques et assureurs » et la communication FINMA sur la surveillance 08/2024 (18 décembre 2024) lorsqu'une banque met de l'IA dans ses processus — auto-évaluation, inventaire des fonctions externalisées, information préalable sur les sous-traitants exerçant des fonctions essentielles, droit de regard de la FINMA, secret bancaire art. 47 LB.
 
 ## Contact
 contact@arkneysagency.ch · Zurich, Suisse
