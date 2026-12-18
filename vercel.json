@@ -80,16 +80,6 @@
       "permanent": true
     },
     {
-      "source": "/de",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/de/:path*",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/home",
       "destination": "/",
       "permanent": true
@@ -212,6 +202,11 @@
     {
       "source": "/ia-banque-privee-suisse",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/de/:path((?!mise-a-jour-dossiers-clients$).+)",
+      "destination": "/de",
       "permanent": true
     }
   ]
