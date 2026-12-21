@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Revue périodique des dossiers – démonstration Arkneys Agency</title>
+<meta name="description" content="Démonstration sur dossiers fictifs : l'agent Arkneys classe les documents d'un gérant de fortune et contrôle chaque dossier client.">
+<style>
+*{box-sizing:border-box}
+:root{--creme:#FAF6EC;--creme2:#F3ECDC;--marine:#0F1B2D;--bronze:#7D5F33;--bronze-clair:#C9A66B;--bord:#E3E6EB;--gris:#4A5568;--vert:#2f6b4f;--rouge:#9b2c2c}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--marine);font-family:-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif;line-height:1.5}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;border-bottom:1px solid var(--bord)}
+.marque{font-weight:600;letter-spacing:.01em;white-space:nowrap}
+.tag{display:inline-block;border:1px solid var(--bronze-clair);color:var(--bronze);border-radius:999px;padding:4px 12px;font-size:13px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:34px 0 12px;text-wrap:balance;max-width:18ch}
+h2{font-size:clamp(22px,3vw,28px);line-height:1.2;margin:0 0 6px;text-wrap:balance}
+.intro{font-size:18px;color:var(--gris);max-width:62ch;margin:0}
+section{padding:44px 0;border-bottom:1px solid var(--bord)}
+.sous{color:var(--gris);margin:0 0 18px;max-width:70ch}
+button{font:inherit;min-height:44px;border-radius:8px;border:1px solid var(--marine);background:var(--marine);color:#fff;padding:10px 20px;cursor:pointer}
+button.sec{background:transparent;color:var(--marine)}
+select,input[type=search]{font:inherit;min-height:44px;padding:8px 10px;border:1px solid var(--bord);border-radius:8px;background:#fff;color:var(--marine);max-width:100%}
+:focus-visible{outline:3px solid var(--bronze-clair);outline-offset:2px}
+[hidden]{display:none!important}
+.carte{background:#fff;border:1px solid var(--bord);border-radius:12px;padding:16px;min-width:0}
+.faits{display:flex;gap:10px 26px;flex-wrap:wrap;margin:22px 0 26px;color:var(--gris);font-size:15px}
+.faits b{color:var(--marine)}
+.vrac{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:6px;max-height:190px;overflow:hidden;font-size:13px;color:var(--gris);position:relative}
+.vrac span{background:#fff;border:1px solid var(--bord);border-radius:6px;padding:4px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vrac::after{content:"";position:absolute;inset:auto 0 0 0;height:70px;background:linear-gradient(transparent,var(--creme))}
+.lancer{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:18px}
+.jauge{flex:1;min-width:180px;height:8px;background:var(--creme2);border-radius:99px;overflow:hidden}
+.jauge i{display:block;height:100%;width:0;background:var(--bronze)}
+#etat{font-size:15px;color:var(--gris);min-width:15ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.k b{display:block;font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums}.k span{color:var(--gris);font-size:14px}
+.bar{background:var(--marine);color:var(--creme);border-radius:12px;padding:16px;margin-top:12px}.bar b{color:var(--bronze-clair)}
+.prio{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+.prio button{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;background:#fff;border:1px solid var(--bord);border-radius:12px;padding:14px}
+.prio button:focus-visible{outline:3px solid var(--bronze-clair)}
+.prio .l1{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}.prio p{margin:6px 0 0;font-size:14px;color:var(--gris)}
+.ref{color:var(--bronze);font-weight:600;font-variant-numeric:tabular-nums}
+.st{color:#fff;border-radius:999px;padding:2px 10px;font-size:13px;white-space:nowrap;display:inline-block}
+.filtres{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+.filtres label{font-size:13px;color:var(--gris);display:grid;gap:3px}
+#compte{margin-left:auto;font-size:14px;color:var(--gris)}
+.deux{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:14px;align-items:start}
+@media(max-width:900px){.deux{grid-template-columns:minmax(0,1fr)}}
+.tablo{overflow:auto;max-height:560px;border:1px solid var(--bord);border-radius:12px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{position:sticky;top:0;background:var(--creme2);text-align:left;font-weight:600;padding:10px;white-space:nowrap}
+td{padding:9px 10px;border-top:1px solid var(--bord);vertical-align:top}
+tbody tr{cursor:pointer}tbody tr:hover{background:#FBF8F1}tbody tr.sel{background:var(--creme2)}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+#fiche{position:sticky;top:12px}
+#fiche h3{margin:0;font-size:19px;overflow-wrap:anywhere}
+#fiche .meta{color:var(--gris);font-size:14px;margin:4px 0 10px}
+#fiche ul{margin:0 0 12px;padding-left:18px;font-size:15px}
+.pieces{display:flex;flex-wrap:wrap;gap:6px}
+.pieces button{all:unset;box-sizing:border-box;cursor:pointer;border:1px solid var(--bord);border-radius:8px;padding:9px 12px;font-size:13px;min-height:44px;display:flex;align-items:center}
+.pieces button[aria-pressed=true]{border-color:var(--bronze);background:var(--creme2)}
+.pieces button:focus-visible{outline:3px solid var(--bronze-clair)}
+#doc{margin-top:12px;border:1px dashed var(--bronze-clair);border-radius:8px;padding:12px;font-size:13px;background:#FFFDF8}
+#doc .f{color:var(--gris);margin-bottom:8px;overflow-wrap:anywhere}
+#doc dl{margin:0;display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:3px 10px}
+#doc dt{color:var(--gris)}#doc dd{margin:0;overflow-wrap:anywhere}#doc p{margin:6px 0;overflow-wrap:anywhere}
+.limites{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.limites h3{margin:0 0 6px;font-size:16px}.limites p{margin:0;font-size:15px;color:var(--gris)}
+footer{padding:26px 0 50px;color:var(--gris);font-size:13px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><span class="marque">Arkneys Agency</span><span class="tag">Démonstration · dossiers fictifs</span></header>
+
+<h1>La revue périodique de vos dossiers, préparée pour vous.</h1>
+<p class="intro">Un gérant de fortune inventé, Gestion Exemple SA, nous confie ses documents clients tels qu'ils sont. L'agent les classe, reconstitue chaque dossier et signale ce qui manque. Vos équipes décident.</p>
+<div class="faits"><span><b id="f-docs">–</b> documents en vrac</span><span><b>Genève</b>, gérant fictif</span><span>Date de référence : <b>21 décembre 2026</b></span><span><b>Tout est inventé</b> : aucune donnée réelle</span></div>
+
+<section id="avant" style="padding-top:0">
+  <h2>Avant : les fichiers tels qu'ils arrivent</h2>
+  <p class="sous">Des noms de fichiers sans règle, plusieurs années mélangées. Rien n'indique à quel client appartient un document.</p>
+  <div class="vrac" id="vrac" aria-hidden="true"></div>
+  <div class="lancer">
+    <button type="button" id="lancer">Lancer l'agent</button>
+    <div class="jauge" aria-hidden="true"><i id="jauge"></i></div>
+    <span id="etat" role="status" aria-live="polite"></span>
+  </div>
+</section>
+
+<div id="apres" hidden>
+<section>
+  <h2>Après : l'état de la base client</h2>
+  <p class="sous">Chaque document est rattaché à un client, chaque dossier est contrôlé selon les mêmes critères.</p>
+  <div class="grid" id="chiffres"></div>
+  <div class="bar" id="bilan"></div>
+</section>
+
+<section>
+  <h2>À traiter en priorité</h2>
+  <p class="sous">Les dossiers où l'écart est le plus sérieux, en tenant compte du niveau de risque. Touchez un dossier pour voir le détail.</p>
+  <div class="prio" id="prio"></div>
+</section>
+
+<section id="base">
+  <h2>La base, dossier par dossier</h2>
+  <p class="sous">Chaque constat renvoie au document qui le justifie : choisissez un dossier, puis un document pour le relire.</p>
+  <div class="filtres">
+    <label>Statut<select id="f-statut"><option value="">Tous</option></select></label>
+    <label>Catégorie<select id="f-cat"><option value="">Toutes</option></select></label>
+    <label>Risque<select id="f-risque"><option value="">Tous</option><option>Accru</option><option>Standard</option></select></label>
+    <label>Recherche<input type="search" id="f-q" placeholder="Nom ou référence"></label>
+    <span id="compte"></span>
+  </div>
+  <div class="deux">
+    <div class="tablo"><table><thead><tr><th>Réf.</th><th>Client</th><th>Catégorie</th><th>Risque</th><th>Dernière revue</th><th>Statut</th></tr></thead><tbody id="lignes"></tbody></table></div>
+    <aside class="carte" id="fiche" aria-live="polite"><p class="sous" style="margin:0">Choisissez un dossier dans le tableau.</p></aside>
+  </div>
+</section>
+</div>
+
+<section style="border-bottom:0">
+  <h2>Ce que montre cette démonstration, et ses limites</h2>
+  <p class="sous">Pour que vous sachiez exactement ce que vous regardez.</p>
+  <div class="limites">
+    <div class="carte"><h3>Ce qui est réel</h3><p>Le classement et les contrôles sont calculés sous vos yeux, à partir du texte de chaque document. Rien n'est précalculé.</p></div>
+    <div class="carte"><h3>Ce qui est fictif</h3><p>Le gérant, ses clients, les sociétés, les adresses et les documents sont inventés. Aucune donnée réelle n'a été utilisée.</p></div>
+    <div class="carte"><h3>Vos critères, pas les nôtres</h3><p>Les rythmes de revue (12 mois en risque accru, 36 mois sinon) et les seuils d'ancienneté sont des exemples. Dans un mandat, ils viennent de votre directive interne.</p></div>
+    <div class="carte"><h3>Qui décide</h3><p>L'agent prépare, classe et signale. Il ne prend aucune décision sur un client : chaque dossier est validé par vos équipes.</p></div>
+  </div>
+</section>
+
+<footer>Arkneys Agency, Zurich · contact@arkneysagency.ch · Démonstration sur dossiers fictifs, sans valeur de conseil juridique.</footer>
+</div>
+
+<script src="agent.js"></script>
+<script src="jeu.js"></script>
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const e = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const A = ArkneysAgent, REF = A.jour('21.12.2026');
+  const COULEUR = { 'Complet': '#2f6b4f', 'Complet, échéance proche': '#2f6b4f', 'Doublon': '#7D5F33', 'À vérifier': '#7D5F33', 'À revoir': '#7D5F33', 'Pièce manquante': '#9b2c2c', 'Pièce périmée': '#9b2c2c', 'Pièce incomplète': '#9b2c2c' };
+  const POIDS = { manquante: 5, perimee: 4, incomplete: 4, doublon: 3, verifier: 3, revue: 2, ancien: 1, echeance: 0.5, info: 0 };
+  const docs = ArkneysJeu.generer(100, 2026);
+  const parNom = {}; docs.forEach(d => parNom[d.fichier] = d);
+  let R = null, choisi = null;
+  $('f-docs').textContent = docs.length;
+  $('vrac').innerHTML = docs.slice(0, 60).map(d => '<span>' + e(d.fichier) + '</span>').join('');
+  const pastille = s => '<span class="st" style="background:' + (COULEUR[s] || '#4A5568') + '">' + e(s) + '</span>';
+  const score = c => c.doublonDe ? 3.5 : c.constats.reduce((t, k) => t + (POIDS[k[0]] || 0), 0) * (c.risque === 'Accru' ? 1.5 : 1);
+
+  $('lancer').addEventListener('click', () => {
+    $('lancer').disabled = true;
+    const calme = matchMedia('(prefers-reduced-motion: reduce)').matches, duree = calme ? 0 : 2200, t0 = performance.now();
+    (function pas(t) {
+      const p = duree ? Math.min(1, (t - t0) / duree) : 1;
+      $('jauge').style.width = (p * 100) + '%';
+      $('etat').textContent = 'Lecture : ' + Math.round(p * docs.length) + ' sur ' + docs.length;
+      if (p < 1) return requestAnimationFrame(pas);
+      R = A.analyser(docs, REF); afficher();
+    })(t0);
+  });
+
+  function afficher() {
+    const c = R.chiffres;
+    $('etat').textContent = c.lus + ' documents lus, ' + c.dossiers + ' dossiers reconstitués.';
+    const cartes = [[c.lus, 'documents lus et classés'], [c.dossiers, 'dossiers clients reconstitués'], [c.doublons, 'doublons à fusionner'], [c.manquantes, 'pièces manquantes'], [c.perimees, 'pièces périmées ou incomplètes'], [c.revues, 'revues en retard']];
+    $('chiffres').innerHTML = cartes.map(x => '<div class="carte k"><b>' + x[0] + '</b><span>' + e(x[1]) + '</span></div>').join('');
+    $('bilan').innerHTML = 'Dossiers complets : <b>' + R.complets + ' sur ' + c.dossiers + '</b>. Dossiers restant à trancher par vos équipes : <b>' + (c.dossiers - R.complets) + '</b>.' + (R.orphelins.length + R.inconnus.length ? ' Documents non classés : <b>' + (R.orphelins.length + R.inconnus.length) + '</b>.' : '');
+    const top = R.clients.slice().sort((a, b) => score(b) - score(a)).slice(0, 6);
+    $('prio').innerHTML = top.map(k => '<button type="button" data-ref="' + e(k.ref) + '"><div class="l1"><span class="ref">' + e(k.ref) + '</span><strong>' + e(k.nom) + '</strong>' + pastille(k.statut) + '</div><p>' + e(k.categorie) + ' · risque ' + e(k.risque.toLowerCase()) + ' · ' + e(k.constats.filter(x => x[0] !== 'info').map(x => x[1]).slice(0, 2).join(' ')) + '</p></button>').join('');
+    const uniq = f => Array.from(new Set(R.clients.map(f))).sort();
+    $('f-statut').innerHTML = '<option value="">Tous</option>' + uniq(k => k.statut).map(s => '<option>' + e(s) + '</option>').join('');
+    $('f-cat').innerHTML = '<option value="">Toutes</option>' + uniq(k => k.categorie).map(s => '<option>' + e(s) + '</option>').join('');
+    $('apres').hidden = false;
+    tableau();
+    $('apres').scrollIntoView({ block: 'start' });
+  }
+
+  function filtres() {
+    const s = $('f-statut').value, k = $('f-cat').value, r = $('f-risque').value, q = $('f-q').value.trim().toLowerCase();
+    return R.clients.filter(c => (!s || c.statut === s) && (!k || c.categorie === k) && (!r || c.risque === r) && (!q || (c.nom + ' ' + c.ref).toLowerCase().includes(q)));
+  }
+  function tableau() {
+    const l = filtres();
+    $('compte').textContent = l.length + ' dossier' + (l.length > 1 ? 's' : '') + ' sur ' + R.clients.length;
+    $('lignes').innerHTML = l.map(c => '<tr tabindex="0" data-ref="' + e(c.ref) + '"' + (c.ref === choisi ? ' class="sel"' : '') + '><td class="n ref">' + e(c.ref) + '</td><td>' + e(c.nom) + '</td><td>' + e(c.categorie) + '</td><td>' + e(c.risque) + '</td><td class="n">' + (A.fr(c.derniereRevue) || 'aucune') + '</td><td>' + pastille(c.statut) + '</td></tr>').join('') || '<tr><td colspan="6">Aucun dossier ne correspond à ces filtres.</td></tr>';
+  }
+  function ouvrir(ref, defiler) {
+    const c = R.clients.find(x => x.ref === ref); if (!c) return;
+    choisi = ref;
+    document.querySelectorAll('#lignes tr').forEach(tr => tr.classList.toggle('sel', tr.dataset.ref === ref));
+    const constats = c.constats.map(x => '<li>' + e(x[1]) + '</li>').join('') || '<li>Aucun constat : dossier complet et à jour.</li>';
+    $('fiche').innerHTML = '<div style="display:flex;gap:8px;align-items:baseline;flex-wrap:wrap"><span class="ref">' + e(c.ref) + '</span>' + pastille(c.statut) + '</div><h3>' + e(c.nom) + '</h3>' +
+      '<p class="meta">' + e(c.categorie) + ' · risque ' + e(c.risque.toLowerCase()) + ' · ouverture ' + A.fr(c.ouverture) + ' · dernière revue : ' + (A.fr(c.derniereRevue) || 'aucune') + '</p>' +
+      '<strong>Constats</strong><ul>' + constats + '</ul><strong>Documents du dossier</strong><div class="pieces" style="margin-top:8px">' +
+      c.pieces.map((p, i) => '<button type="button" aria-pressed="false" data-doc="' + i + '">' + e(p.nom) + '</button>').join('') + '</div><div id="doc" hidden></div>';
+    $('fiche').dataset.ref = ref;
+    if (defiler) $('base').scrollIntoView({ block: 'start' });
+  }
+  function lireDoc(c, i) {
+    const p = c.pieces[i], d = parNom[p.fichier], lignes = d.lignes.slice(3);
+    let h = '<div class="f">Fichier d\'origine : ' + e(p.fichier) + '</div><p><strong>' + e(lignes[0]) + '</strong></p><dl>', k = 1, ouvert = true;
+    while (k < lignes.length) {
+      const l = lignes[k];
+      if (l === 'Lieu et date') {
+        const fin = lignes.slice(k + 2), dt = fin.find(x => /\d{2}\.\d{2}\.\d{4}/.test(x)), sg = fin.find(x => x.startsWith('~'));
+        if (!ouvert) { h += '<dl>'; ouvert = true; }
+        h += '<dt>Lieu et date</dt><dd>' + (dt ? e(dt) : '<em>(vide)</em>') + '</dd><dt>Signature</dt><dd>' + (sg ? e(sg.replace(/~/g, '').trim()) : '<em>(absente)</em>') + '</dd>';
+        break;
+      }
+      if (A.LIBELLES.has(l)) {
+        const s = lignes[k + 1], vide = s === undefined || A.LIBELLES.has(s);
+        if (!ouvert) { h += '<dl>'; ouvert = true; }
+        h += '<dt>' + e(l) + '</dt><dd>' + (vide ? '<em>(vide)</em>' : e(s)) + '</dd>'; k += vide ? 1 : 2;
+      } else { if (ouvert) { h += '</dl>'; ouvert = false; } h += '<p>' + e(l) + '</p>'; k++; }
+    }
+    if (ouvert) h += '</dl>';
+    const z = $('doc'); z.innerHTML = h; z.hidden = false;
+    document.querySelectorAll('.pieces button').forEach((b, j) => b.setAttribute('aria-pressed', j === i ? 'true' : 'false'));
+  }
+
+  ['f-statut', 'f-cat', 'f-risque'].forEach(id => $(id).addEventListener('change', tableau));
+  $('f-q').addEventListener('input', tableau);
+  $('lignes').addEventListener('click', ev => { const tr = ev.target.closest('tr[data-ref]'); if (tr) ouvrir(tr.dataset.ref); });
+  $('lignes').addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { const tr = ev.target.closest('tr[data-ref]'); if (tr) { ev.preventDefault(); ouvrir(tr.dataset.ref); } } });
+  $('prio').addEventListener('click', ev => { const b = ev.target.closest('button[data-ref]'); if (b) { $('f-statut').value = ''; $('f-cat').value = ''; $('f-risque').value = ''; $('f-q').value = b.dataset.ref; tableau(); ouvrir(b.dataset.ref, true); } });
+  $('fiche').addEventListener('click', ev => { const b = ev.target.closest('button[data-doc]'); if (b) lireDoc(R.clients.find(x => x.ref === $('fiche').dataset.ref), +b.dataset.doc); });
+})();
+</script>
+</body>
+</html>
