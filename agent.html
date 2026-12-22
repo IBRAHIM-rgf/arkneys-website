@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Agent Arkneys – lecture par le modèle</title>
+<style>
+*{box-sizing:border-box}
+:root{--creme:#FAF6EC;--creme2:#F3ECDC;--marine:#0F1B2D;--bronze:#7D5F33;--bronze-clair:#C9A66B;--bord:#E3E6EB;--gris:#4A5568}
+body{margin:0;background:var(--creme);color:var(--marine);font-family:-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif;line-height:1.5}
+.wrap{max-width:900px;margin:auto;padding:0 20px 60px}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;border-bottom:1px solid var(--bord)}
+.marque{font-weight:600;white-space:nowrap}
+.tag{display:inline-block;border:1px solid var(--bronze-clair);color:var(--bronze);border-radius:999px;padding:4px 12px;font-size:13px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.12;margin:30px 0 10px;text-wrap:balance}
+h2{font-size:21px;margin:36px 0 10px;text-wrap:balance}
+.sous{color:var(--gris);margin:0 0 16px;max-width:66ch}
+.avis{background:#fff;border:1px solid var(--bronze-clair);border-radius:12px;padding:14px;font-size:15px}
+.carte{background:#fff;border:1px solid var(--bord);border-radius:12px;padding:16px;min-width:0}
+label{display:grid;gap:4px;font-size:14px;color:var(--gris)}
+input,select{font:inherit;min-height:44px;padding:8px 10px;border:1px solid var(--bord);border-radius:8px;background:#fff;color:var(--marine);max-width:100%}
+button,.btn{font:inherit;min-height:44px;border-radius:8px;border:1px solid var(--marine);background:var(--marine);color:#fff;padding:10px 18px;cursor:pointer;display:inline-flex;align-items:center}
+button.sec{background:transparent;color:var(--marine)}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--bronze-clair);outline-offset:2px}
+[hidden]{display:none!important}
+.ligne{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+#msg{min-height:1.5em;font-size:15px;color:var(--gris);margin-top:10px}
+#msg.err{color:#9b2c2c}
+#depot{margin-top:14px;border:2px dashed var(--bronze-clair);border-radius:12px;padding:24px 16px;text-align:center;background:#fff}
+#depot.survol{background:var(--creme2)}
+#fichiers{position:absolute;width:1px;height:1px;opacity:0}
+.jauge{height:8px;background:var(--creme2);border-radius:99px;overflow:hidden;margin-top:14px}.jauge i{display:block;height:100%;width:0;background:var(--bronze)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.k b{display:block;font-size:32px;line-height:1.1;font-variant-numeric:tabular-nums}.k span{color:var(--gris);font-size:14px}
+.bar{background:var(--marine);color:var(--creme);border-radius:12px;padding:16px;margin-top:12px}.bar b{color:var(--bronze-clair)}
+article{background:#fff;border:1px solid var(--bord);border-radius:12px;padding:14px;margin:10px 0}
+article header{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+article h3{font-size:17px;margin:0;flex:1;min-width:0;overflow-wrap:anywhere}
+.ref{color:var(--bronze);font-weight:600;font-variant-numeric:tabular-nums}
+.st{color:#fff;border-radius:999px;padding:2px 10px;font-size:13px;white-space:nowrap}
+.meta{color:var(--gris);font-size:14px;margin:6px 0 4px}
+article ul{margin:0;padding-left:18px;font-size:15px}
+details{margin-top:8px;font-size:14px;color:var(--gris)}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+details li{overflow-wrap:anywhere;margin-bottom:4px}
+footer{color:var(--gris);font-size:13px;margin-top:34px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><span class="marque">Arkneys Agency</span><span class="tag">Dossiers fictifs uniquement</span></header>
+
+<h1>Déposez des dossiers, le modèle les lit.</h1>
+<p class="sous">Chaque document est lu par un modèle hébergé en Suisse chez Infomaniak, qui en tire le type, le client et les dates. Les contrôles restent faits par des règles, et la décision par vos équipes.</p>
+<p class="avis"><strong>À lire avant de déposer un fichier.</strong> Sur cette page d'essai, le texte des documents passe par un serveur situé hors de Suisse avant d'atteindre le modèle. N'y déposez que des documents fictifs. Dans un mandat, tout le traitement se fait en Suisse.</p>
+
+<h2>1. Accès</h2>
+<form id="acces" class="ligne" autocomplete="off">
+  <label>Code d'accès<input type="password" id="code" autocomplete="off" required></label>
+  <button type="submit" id="entrer">Se connecter</button>
+</form>
+<div id="msg" role="status" aria-live="polite"></div>
+
+<div id="outil" hidden>
+  <h2>2. Réglages</h2>
+  <div class="ligne">
+    <label>Modèle<select id="modele"></select></label>
+    <label>Date de référence<input type="date" id="date-ref"></label>
+  </div>
+
+  <h2>3. Documents</h2>
+  <div id="depot">
+    <p class="sous" style="margin:0 auto 12px">Glissez ici des PDF ou une archive zip, ou</p>
+    <label class="btn" for="fichiers" style="color:#fff">Choisir des fichiers</label>
+    <input type="file" id="fichiers" multiple accept=".pdf,.zip,application/pdf,application/zip">
+    <div class="jauge" aria-hidden="true"><i id="jauge"></i></div>
+    <div id="etat" role="status" aria-live="polite" style="margin-top:10px;font-size:15px;color:var(--gris);min-height:1.5em"></div>
+  </div>
+</div>
+
+<div id="resultat" hidden>
+  <h2>État de la base client</h2>
+  <p class="sous" id="resume"></p>
+  <div class="grid" id="chiffres"></div>
+  <div class="bar" id="bilan"></div>
+  <h2>Dossier par dossier</h2>
+  <div id="dossiers"></div>
+  <div id="non-classes"></div>
+  <button type="button" class="sec" id="recommencer" style="margin-top:14px">Recommencer</button>
+</div>
+
+<footer>Arkneys Agency · Page d'essai. Le modèle lit, les règles signalent, une personne valide. Les rythmes de revue (12 mois en risque accru, 36 mois sinon) et les seuils d'ancienneté sont des exemples.</footer>
+</div>
+
+<script src="lib/pdf.min.js"></script>
+<script src="lib/jszip.min.js"></script>
+<script src="agent.js"></script>
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const e = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const A = ArkneysAgent;
+  const COULEUR = { 'Complet': '#2f6b4f', 'Complet, échéance proche': '#2f6b4f', 'Doublon': '#7D5F33', 'À vérifier': '#7D5F33', 'À revoir': '#7D5F33', 'Pièce manquante': '#9b2c2c', 'Pièce périmée': '#9b2c2c', 'Pièce incomplète': '#9b2c2c' };
+  const TYPES = ['fiche', 'identite', 'domicile', 'form_a', 'form_k', 'registre', 'origine', 'revue'];
+  let code = '', occupe = false;
+  if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = 'lib/pdf.worker.min.js';
+  const auj = new Date();
+  $('date-ref').value = auj.getFullYear() + '-' + String(auj.getMonth() + 1).padStart(2, '0') + '-' + String(auj.getDate()).padStart(2, '0');
+  const dire = (t, err) => { $('msg').textContent = t; $('msg').classList.toggle('err', !!err); };
+
+  async function appel(charge) {
+    const r = await fetch('/api/lecture', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.assign({ code }, charge)) });
+    let j = {}; try { j = await r.json(); } catch (x) { /* réponse vide */ }
+    if (!r.ok) throw new Error((j.erreur || ('Erreur ' + r.status)) + (j.manque ? ' Il manque : ' + j.manque.join(', ') + '.' : '') + (j.detail ? ' ' + j.detail : ''));
+    return j;
+  }
+
+  $('acces').addEventListener('submit', async ev => {
+    ev.preventDefault();
+    code = $('code').value; $('entrer').disabled = true; dire('Vérification…');
+    try {
+      const j = await appel({ action: 'modeles' });
+      if (!j.modeles.length) throw new Error('Aucun modèle disponible sur ce compte.');
+      const defaut = j.defaut && j.modeles.includes(j.defaut) ? j.defaut : (j.modeles.find(m => /mistral/i.test(m) && /small/i.test(m)) || j.modeles[0]);
+      $('modele').innerHTML = j.modeles.map(m => '<option' + (m === defaut ? ' selected' : '') + '>' + e(m) + '</option>').join('');
+      $('outil').hidden = false; dire('Connecté. ' + j.modeles.length + ' modèles disponibles.');
+    } catch (x) { dire(x.message, true); code = ''; }
+    $('entrer').disabled = false;
+  });
+
+  async function textePdf(octets) {
+    const doc = await pdfjsLib.getDocument({ data: octets }).promise; let l = [];
+    for (let p = 1; p <= doc.numPages; p++) l = l.concat((await (await doc.getPage(p)).getTextContent()).items.map(i => i.str));
+    return l.map(x => x.trim()).filter(Boolean).join('\n');
+  }
+  async function rassembler(liste) {
+    const pdfs = [];
+    for (const f of liste) {
+      const nom = f.name.toLowerCase();
+      if (nom.endsWith('.zip')) {
+        const zip = await JSZip.loadAsync(await f.arrayBuffer());
+        for (const ch of Object.keys(zip.files)) {
+          const z = zip.files[ch];
+          if (z.dir || !ch.toLowerCase().endsWith('.pdf') || ch.includes('__MACOSX') || ch.includes('/classement/')) continue;
+          pdfs.push({ fichier: ch.split('/').pop(), octets: await z.async('uint8array') });
+        }
+      } else if (nom.endsWith('.pdf')) pdfs.push({ fichier: f.name, octets: new Uint8Array(await f.arrayBuffer()) });
+    }
+    return pdfs;
+  }
+  // Traduit la réponse du modèle dans la forme attendue par les règles de contrôle
+  function versDocument(fichier, d) {
+    d = d || {};
+    const v = k => typeof d[k] === 'string' ? d[k] : '';
+    const ref = v('reference').replace(/\D/g, '').slice(-4);
+    const champs = { Cocontractant: v('titulaire'), Nature: v('nature'), 'Date de naissance': v('date_naissance'), 'Domicile / siège': v('adresse'),
+      'Pays de résidence fiscale': v('pays_residence_fiscale'), "Date d'ouverture": v('date_ouverture'), 'Catégorie de risque': v('categorie_risque') || 'Standard',
+      'Origine des fonds': v('origine_fonds'), 'Dernière revue périodique': v('derniere_revue'), 'Prénom': v('prenom'), Nom: v('nom'), "Date d'expiration": v('date_expiration'),
+      Titulaire: v('titulaire'), 'Adresse de livraison': v('adresse'), 'Date de la facture': v('date_document'), 'Raison sociale': v('titulaire'),
+      "Date de l'extrait": v('date_document'), 'Date de la revue': v('date_document') };
+    if (ref.length === 4) champs.ref = ref;
+    let lignes = ['Signature', v('date_signature') || (d.signe ? v('date_document') : ''), d.signe ? '~ signé ~' : ''];
+    if (d.type === 'identite') lignes = [v('date_document') || v('date_signature')];
+    return { fichier, type: TYPES.includes(d.type) ? d.type : null, champs, lignes: lignes.filter(Boolean), lecture: d };
+  }
+
+  async function traiter(liste) {
+    if (occupe || !liste || !liste.length) return;
+    occupe = true; $('resultat').hidden = true;
+    const etat = t => { $('etat').textContent = t; };
+    try {
+      etat('Ouverture des fichiers…');
+      const pdfs = await rassembler(Array.from(liste));
+      if (!pdfs.length) { etat('Aucun PDF trouvé dans la sélection.'); occupe = false; return; }
+      const modele = $('modele').value, docs = new Array(pdfs.length), jetons = { lus: 0, produits: 0 };
+      let fait = 0, suivant = 0, erreur = null;
+      const ouvrier = async () => {
+        while (suivant < pdfs.length && !erreur) {
+          const i = suivant++, p = pdfs[i];
+          try {
+            let texte = ''; try { texte = await textePdf(p.octets); } catch (x) { texte = ''; }
+            if (!texte) docs[i] = { fichier: p.fichier, type: null, champs: {}, lignes: [], lecture: { type: 'illisible' } };
+            else { const j = await appel({ action: 'lire', modele, texte }); jetons.lus += j.jetons.lus; jetons.produits += j.jetons.produits; docs[i] = versDocument(p.fichier, j.lecture); }
+          } catch (x) { erreur = x; }
+          fait++; $('jauge').style.width = (fait / pdfs.length * 100) + '%'; etat('Lecture par le modèle : ' + fait + ' sur ' + pdfs.length);
+        }
+      };
+      await Promise.all([ouvrier(), ouvrier(), ouvrier()]);
+      if (erreur) { etat('Lecture interrompue : ' + erreur.message); occupe = false; return; }
+      const v = $('date-ref').value.split('-'), ref = v.length === 3 ? new Date(Date.UTC(+v[0], +v[1] - 1, +v[2])) : new Date();
+      afficher(A.analyser(docs, ref), ref, docs, modele, jetons);
+      etat(pdfs.length + ' documents lus.');
+    } catch (x) { etat('Erreur : ' + x.message); }
+    occupe = false;
+  }
+
+  function afficher(r, ref, docs, modele, jetons) {
+    const c = r.chiffres, lectures = {}; docs.forEach(d => lectures[d.fichier] = d.lecture || {});
+    $('resume').textContent = 'Modèle : ' + modele + ' · date de référence : ' + A.fr(ref) + ' · jetons lus : ' + jetons.lus + ', produits : ' + jetons.produits + '.';
+    const cartes = [[c.lus, 'documents lus'], [c.dossiers, 'dossiers clients reconstitués'], [c.doublons, 'doublons à fusionner'], [c.manquantes, 'pièces manquantes'], [c.perimees, 'pièces périmées ou incomplètes'], [c.revues, 'revues en retard']];
+    $('chiffres').innerHTML = cartes.map(x => '<div class="carte k"><b>' + x[0] + '</b><span>' + e(x[1]) + '</span></div>').join('');
+    $('bilan').innerHTML = c.dossiers ? 'Dossiers complets : <b>' + r.complets + ' sur ' + c.dossiers + '</b>. Dossiers restant à trancher par vos équipes : <b>' + (c.dossiers - r.complets) + '</b>.' : 'Aucune fiche client reconnue : aucun dossier ne peut être reconstitué.';
+    $('dossiers').innerHTML = r.clients.map(k => {
+      const constats = k.constats.map(x => '<li>' + e(x[1]) + '</li>').join('') || '<li>Aucun constat.</li>';
+      const pieces = k.pieces.map(p => { const l = lectures[p.fichier] || {}; return '<li><strong>' + e(p.nom) + '</strong> · ' + e(p.fichier) + '<br>Lu par le modèle : ' + e(['titulaire', 'date_document', 'date_expiration', 'adresse'].filter(x => l[x]).map(x => x.replace(/_/g, ' ') + ' : ' + l[x]).join(' ; ') || 'aucun champ') + '</li>'; }).join('');
+      return '<article><header><span class="ref">' + e(k.ref) + '</span><h3>' + e(k.nom) + '</h3><span class="st" style="background:' + (COULEUR[k.statut] || '#4A5568') + '">' + e(k.statut) + '</span></header><p class="meta">' + e(k.categorie) + ' · risque ' + e(k.risque.toLowerCase()) + ' · dernière revue : ' + (A.fr(k.derniereRevue) || 'aucune') + '</p><ul>' + constats + '</ul><details><summary>Documents du dossier et ce que le modèle y a lu</summary><ul>' + pieces + '</ul></details></article>';
+    }).join('');
+    const reste = r.orphelins.concat(r.inconnus);
+    $('non-classes').innerHTML = reste.length ? '<h2>Documents non classés</h2><div class="carte"><ul style="margin:0;padding-left:18px">' + reste.map(n => '<li>' + e(n) + ' <span style="color:var(--gris)">(type lu : ' + e((lectures[n] || {}).type || 'inconnu') + ')</span></li>').join('') + '</ul></div>' : '';
+    $('resultat').hidden = false; $('resultat').scrollIntoView({ block: 'start' });
+  }
+
+  $('fichiers').addEventListener('change', ev => traiter(ev.target.files));
+  const zone = $('depot');
+  ['dragenter', 'dragover'].forEach(n => zone.addEventListener(n, ev => { ev.preventDefault(); zone.classList.add('survol'); }));
+  ['dragleave', 'drop'].forEach(n => zone.addEventListener(n, ev => { ev.preventDefault(); zone.classList.remove('survol'); }));
+  zone.addEventListener('drop', ev => traiter(ev.dataTransfer.files));
+  $('recommencer').addEventListener('click', () => { $('fichiers').value = ''; $('resultat').hidden = true; $('jauge').style.width = '0'; $('etat').textContent = ''; window.scrollTo(0, 0); });
+})();
+</script>
+</body>
+</html>

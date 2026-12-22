@@ -45,7 +45,8 @@
   function analyser(fichiers, refDate) {
     const docs = [], inconnus = [];
     for (const f of fichiers) {
-      const d = lire(f.lignes);
+      // un document déjà lu (par le modèle) arrive avec son type et ses champs ; sinon lecture par règles
+      const d = f.champs ? { type: f.type || null, champs: f.champs, lignes: f.lignes || [] } : lire(f.lignes);
       if (!d.type) inconnus.push(f.fichier); else docs.push(Object.assign({ fichier: f.fichier }, d));
     }
     docs.sort((a, b) => a.fichier < b.fichier ? -1 : 1);
